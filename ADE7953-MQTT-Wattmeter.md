@@ -48,11 +48,13 @@ ESP8266_1032096/
     * /V_INST
 
 ***
+### _Reboot_
 ### ESP8266_1032096/ESP8266/Control/_Reboot_
 Der ESP8266 führt einen Softreset durch.
 
 ***
 
+### _read_
 ### ESP8266_1032096/ADE7953/Control/_read_ ADE7953-Register
 Liest den Inhalt eines Registers des ADE7953.
 Das Register kann sowohl Hexadezimal, als auch Binär, Dezimal oder mit Registernamen angesprochen werden.
@@ -74,6 +76,7 @@ Beispiele:
 
 ***
 
+### _write_
 ### ESP8266_1032096/ADE7953/Control/_write_ ADE7953-Register,Wert
 Schreibt einen Wert in ein Registers des ADE7953.
 Das Register und der Registerwert können sowohl Hexadezimal, als auch Binär oder Dezimal angegeben werden.
@@ -97,9 +100,23 @@ Beispiele:
 
 ***
 
-### ESP8266_1032096/ADE7953/Control/_xxx_ xxx
-Schreibt einen Wert in ein Registers des ADE7953.
+### _readBit_
+### ESP8266_1032096/ADE7953/Control/_readBit_ ADE7953-Register,Bit
+Liest ein Bit eines Registers des ADE7953.
+Das Register kann sowohl Hexadezimal, als auch Binär, Dezimal oder mit Registernamen angesprochen werden.
+Als Ergebnis des readings published der ESP8266 vier Topics:
 
+`ESP8266_1032096/ADE7953/Last_RW` - Register des letzten readings     
+`ESP8266_1032096/ADE7953/Last_RW/BIN` - Binärwertwert des letzten readings     
+`ESP8266_1032096/ADE7953/Last_RW/Bit` - Bitnummer des gelesenes Bits     
+`ESP8266_1032096/ADE7953/Last_RW/value` - Wert des gelesenen Bits     
+ 
+Beispiele:   
+
+| MQTT-payload | ESP8266 publish ESP8266_1032096/ADE7953/Last_RW/BIN und /Bit und /value|
+| :---         |          ---: |
+| `0x281,2`   | 110111, 2, 1| 
+| `AIGAIN,3`   | 110111, 3, 0| 
 
 ***
 
