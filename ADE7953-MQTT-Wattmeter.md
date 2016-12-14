@@ -67,7 +67,7 @@ Als Ergebnis des readings published der ESP8266 vier Topics:
  
 Beispiele:   
 
-| MQTT-payload | ESP8266 publish ESP8266_1032096/ADE7953/Last_RW/HEX (BIN, DEC)|
+| MQTT-payload | ESP8266 publish <\cr> ESP8266_1032096/ADE7953/Last_RW/HEX                    ESP8266_1032096/ADE7953/Last_RW/BIN                    ESP8266_1032096/ADE7953/Last_RW/DEC|
 | :---         |          ---: |
 | `0x281`   | 0x400000 (10000000000000000000000, 4194304| 
 | `0b1010000001`     | 0x400000 (10000000000000000000000, 4194304| 
