@@ -120,7 +120,7 @@ Beispiele:
 
 ***
 
-# Webinterface
+# ESP8266-Configuration
 
 ***
 
@@ -130,11 +130,9 @@ Beispiele:
 
 # Messwerte auslesen
 
+***
 
-| Header| <dl>Is something people <br> use sometimes.</dl>|
-| :---         |          ---: |
-| `0x281,2`   | 110111, 2, 1| 
-| `AIGAIN,3`   | 110111, 3, 0| 
+# OTA
 
 
 
