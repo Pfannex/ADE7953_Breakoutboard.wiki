@@ -67,12 +67,12 @@ Als Ergebnis des readings published der ESP8266 vier Topics:
  
 Beispiele:   
 
-| MQTT-payload | ESP8266 publish <\cr> ESP8266_1032096/ADE7953/Last_RW/HEX                    ESP8266_1032096/ADE7953/Last_RW/BIN                    ESP8266_1032096/ADE7953/Last_RW/DEC|
-| :---         |          ---: |
-| `0x281`   | 0x400000 (10000000000000000000000, 4194304| 
-| `0b1010000001`     | 0x400000 (10000000000000000000000, 4194304| 
-| `641`     | 0x400000 (10000000000000000000000, 4194304| 
-| `AIGAIN`     | 0x400000 (10000000000000000000000, 4194304| 
+| MQTT-payload |Type| <dl>ESP8266 publish<br>ESP8266_1032096/ADE7953/Last_RW<br>ESP8266_1032096/ADE7953/Last_RW/HEX<br>ESP8266_1032096/ADE7953/Last_RW/BIN<br>ESP8266_1032096/ADE7953/Last_RW/DEC</dl>|
+| :--- | ---: | :--- |
+| `0x281`   | <dl>REG<br>HEX<br>BIN<br>DEC</dl> | <dl>0x281<br>0x400000<br>10000000000000000000000<br>4194304</dl> | 
+| `0b1010000001`| <dl>REG<br>HEX<br>BIN<br>DEC</dl> | <dl>0x281<br>0x400000<br>10000000000000000000000<br>4194304</dl> | 
+| `641`     | <dl>REG<br>HEX<br>BIN<br>DEC</dl> | <dl>0x281<br>0x400000<br>10000000000000000000000<br>4194304</dl> | 
+| `AIGAIN`     | <dl>REG<br>HEX<br>BIN<br>DEC</dl> |<dl>0x281<br>0x400000<br>10000000000000000000000<br>4194304</dl> | 
 
 ***
 
@@ -130,6 +130,11 @@ Beispiele:
 
 # Messwerte auslesen
 
+
+| Header| <dl>Is something people <br> use sometimes.</dl>|
+| :---         |          ---: |
+| `0x281,2`   | 110111, 2, 1| 
+| `AIGAIN,3`   | 110111, 3, 0| 
 
 
 
