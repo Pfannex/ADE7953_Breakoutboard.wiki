@@ -67,7 +67,7 @@ Als Ergebnis des readings published der ESP8266 vier Topics:
  
 Beispiele:   
 
-| MQTT-payload |Type| <dl>ESP8266 publish<br>ESP8266_1032096/ADE7953/Last_RW<br>ESP8266_1032096/ADE7953/Last_RW/HEX<br>ESP8266_1032096/ADE7953/Last_RW/BIN<br>ESP8266_1032096/ADE7953/Last_RW/DEC</dl>|
+| <dl>MQTT-Broker publish -> ESP8266<br>ESP8266_1032096/ADE7953/Control/read 0x281<br><br><br><br><br>Payload</dl> |<dl><br><br><br><br><br><br>Type</dl>| <dl>ESP8266 publish -> MQTT-Broker <br>ESP8266_1032096/ADE7953/Last_RW<br>ESP8266_1032096/ADE7953/Last_RW/HEX<br>ESP8266_1032096/ADE7953/Last_RW/BIN<br>ESP8266_1032096/ADE7953/Last_RW/DEC<br><br>Feedback</dl>|
 | :--- | ---: | :--- |
 | `0x281`   | <dl>REG<br>HEX<br>BIN<br>DEC</dl> | <dl>0x281<br>0x400000<br>10000000000000000000000<br>4194304</dl> | 
 | `0b1010000001`| <dl>REG<br>HEX<br>BIN<br>DEC</dl> | <dl>0x281<br>0x400000<br>10000000000000000000000<br>4194304</dl> | 
