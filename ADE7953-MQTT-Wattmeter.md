@@ -14,7 +14,7 @@ Z.B. ESP8266_1032096
 
 Folgende Topics werden vom ESP8266 **subscribed**:
 
-ESP8266_1032096/ 
+ESP8266_1032096 
 - /ESP8266
   - /Control
     - /Reboot
@@ -33,7 +33,7 @@ ESP8266_1032096/
 
 Folgende Topics werden vom ESP8266 **published**:
 
-ESP8266_1032096/ 
+ESP8266_1032096 
 * /ADE7953
   * /Last_RW
     * /HEX
