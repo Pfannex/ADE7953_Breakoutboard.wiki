@@ -23,24 +23,26 @@ Noch nicht umgesetzt
 
 # Accesspoint
 
-Noch nicht umgesetzt
+Hier können die Zugangsdaten des Accesspoint geändert werden.
 
 ***
 
 # WiFi
 
-Noch nicht umgesetzt
+Hier können die Zugangsdaten zum eigenen WLAN eingestellt werden.
+Bei erfolgreichem Reboot verbindet sich der ESP mit dem eigenen DHCP-Server.
 
 ***
 
 # MQTT-Server
 
-Noch nicht umgesetzt
+Zugangsdaten für den eigenen MQTT-Broker.
+Der Devicename wird jedem Topic voran gestellt.
+**ESP8266_1032096/...**
 
 ***
 
 # OTA-Update-Server
 
-Noch nicht umgesetzt
-
-***
+Bei Bedarf kann hier ein beliebiger Webserver einen flashbaren *.bin File bereit stellen.
+Damit ist es möglich ein Firmwareupdate über MQTT anzustoßen.
