@@ -58,6 +58,9 @@ Der ESP8266 führt einen Softreset durch.
 ### ESP8266_1032096/ADE7953/Control/_read_ ADE7953-Register
 Liest den Inhalt eines Registers des ADE7953.
 Das Register kann sowohl Hexadezimal, als auch Binär, Dezimal oder mit Registernamen angesprochen werden.
+
+![](https://github.com/Pfannex/ADE7953_Breakoutboard/blob/master/Pics/read_publish.PNG)  ![](https://github.com/Pfannex/ADE7953_Breakoutboard/blob/master/Pics/read_return.PNG)
+
 Als Ergebnis des readings published der ESP8266 vier Topics:
 
 `ESP8266_1032096/ADE7953/Last_RW` - Register des letzten readings     
