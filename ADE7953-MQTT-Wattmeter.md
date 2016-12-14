@@ -1,11 +1,3 @@
-# ADE7953 MQTT Wattmeter
-
-Der ADE7953 wird über einen ESP8266-WLAN-Controller per I²C angesteuert.
-Aktuell gibt es nur ein Breakoutboard mit Grundbeschaltung. 
-Die Ankopplung der Leistungsmessgrößen erfolgt zu einem späteren Zeitpunkt.
-
-***
-
 # MQTT
 Die externe Konfiguration des ADE7953 erfolgt über einen MQTT-Broker. 
 Alle Topics beginnen mit dem über das Webinterface einstellbaren MQTT-Devicenamen.
