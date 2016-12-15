@@ -50,9 +50,13 @@ Damit ist es möglich ein Firmwareupdate über MQTT anzustoßen.
 # Funktionen
 
 ## Configuration sichern
-Sichert die Einstellungen im Flash des ESP8266
+Sichert die Einstellungen des Web-Interfaces im Flash des ESP8266.
 
 ## Update Firmware
+Hiermit kann ein kompilierter *.bin File von der lokalen Festplatte per OTA auf den ESP8266 geflasht werden. 
 
 ## Reset
+Führt einen Softwarereset auf dem ESP8266 durch.
+
 ## Flash Firmware
+Hiermit kann der kompilierte *.bin File vom angegebenen Update-Web-Server per OTA auf den ESP8266 geflasht werden. 
