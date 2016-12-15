@@ -50,6 +50,9 @@ Damit ist es möglich ein Firmwareupdate über MQTT anzustoßen.
 # Funktionen
 
 ## Configuration sichern
+Sichert die Einstellungen im Flash des ESP8266
+
 ## Update Firmware
+
 ## Reset
 ## Flash Firmware
