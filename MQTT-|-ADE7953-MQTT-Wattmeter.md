@@ -130,25 +130,8 @@ Beispiele:
 
 |Payload|Type|Payload|
 | :--- | ---: | :--- |
-| 0x281,2| <dl>REG<br>BIN<br>Bit<br>value</dl> | <dl>0x281<br>0x400000<br>10000000000000000000000<br>4194304</dl> | 
-| AIGAIN,2| <dl>REG<br>BIN<br>Bit<br>value</dl> |<dl>0x281<br>0x400000<br>10000000000000000000000<br>4194304</dl> | 
-
-
-
-
-
-
-
-
-***
-
- 
-Beispiele:   
-
-| MQTT-payload | ESP8266 publish ESP8266_1032096/ADE7953/Last_RW/BIN und /Bit und /value|
-| :---         |          ---: |
-| `0x281,2`   | 110111, 2, 1| 
-| `AIGAIN,3`   | 110111, 3, 0| 
+| 0x281,2| <dl>REG<br>BIN<br>Bit<br>value</dl> | <dl>0x281<br>110111<br>2<br>1</dl> | 
+| AIGAIN,3| <dl>REG<br>BIN<br>Bit<br>value</dl> |<dl>0x281<br>110111<br>3<br>0</dl> | 
 
 ***
 
