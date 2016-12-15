@@ -9,7 +9,7 @@ Folgende Topics werden vom ESP8266 **subscribed**:
 ESP8266_1032096 
 - /ESP8266
   - /Control
-    - /Reboot
+    - [/Reboot](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/ADE7953-MQTT-Wattmeter/_edit#reboot)
 * /ADE7953
   * /Control
     * /read
