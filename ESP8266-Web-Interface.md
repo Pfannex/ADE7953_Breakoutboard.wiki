@@ -46,3 +46,10 @@ Der Devicename wird jedem Topic voran gestellt.
 
 Bei Bedarf kann hier ein beliebiger Webserver einen flashbaren *.bin File bereit stellen.
 Damit ist es möglich ein Firmwareupdate über MQTT anzustoßen.
+
+# Funktionen
+
+## Configuration sichern
+## Update Firmware
+## Reset
+## Flash Firmware
