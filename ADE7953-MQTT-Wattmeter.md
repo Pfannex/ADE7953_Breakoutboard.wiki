@@ -12,8 +12,8 @@ ESP8266_1032096
     - [/Reboot](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/ADE7953-MQTT-Wattmeter#reboot)
 * /ADE7953
   * /Control
-    * /read
-    * /write
+    * [/Read](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/ADE7953-MQTT-Wattmeter#read)
+    * [/Write](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/ADE7953-MQTT-Wattmeter#write)
     * /readBit
     * /writeBit
     * /init
