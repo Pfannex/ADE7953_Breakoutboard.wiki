@@ -47,7 +47,7 @@ Der ESP8266 führt einen Softreset durch.
 ***
 
 ### _read_
-### ESP8266_1032096/ADE7953/Control/_read_ ADE7953-Register
+### ESP8266_1032096/ADE7953/Control/_read_ ADE7953Register
 Liest den Inhalt eines Registers des ADE7953.
 Das Register kann sowohl Hexadezimal, als auch Binär, Dezimal oder mit Registernamen angesprochen werden.
 
@@ -70,14 +70,14 @@ Beispiele:
 |Payload|Type|Payload|
 | :--- | ---: | :--- |
 | 0x281| <dl>REG<br>HEX<br>BIN<br>DEC</dl> | <dl>0x281<br>0x400000<br>10000000000000000000000<br>4194304</dl> | 
-| 0b1010000001`| <dl>REG<br>HEX<br>BIN<br>DEC</dl> | <dl>0x281<br>0x400000<br>10000000000000000000000<br>4194304</dl> | 
+| 0b1010000001| <dl>REG<br>HEX<br>BIN<br>DEC</dl> | <dl>0x281<br>0x400000<br>10000000000000000000000<br>4194304</dl> | 
 | 641| <dl>REG<br>HEX<br>BIN<br>DEC</dl> | <dl>0x281<br>0x400000<br>10000000000000000000000<br>4194304</dl> | 
 | AIGAIN| <dl>REG<br>HEX<br>BIN<br>DEC</dl> |<dl>0x281<br>0x400000<br>10000000000000000000000<br>4194304</dl> | 
 
 ***
 
 ### _write_
-### ESP8266_1032096/ADE7953/Control/_write_ ADE7953-Register,Wert
+### ESP8266_1032096/ADE7953/Control/_write_ ADE7953Register,Wert
 Schreibt einen Wert in ein Registers des ADE7953.
 Das Register und der Registerwert können sowohl Hexadezimal, als auch Binär oder Dezimal angegeben werden.
 Zusätzlich kann auch der Registername verwendet werden.
@@ -100,18 +100,10 @@ Beispiele:
 |Payload|Type|Payload|
 | :--- | ---: | :--- |
 | 0x281,0xABCD| <dl>REG<br>HEX<br>BIN<br>DEC</dl> | <dl>0x281<br>0x400000<br>10000000000000000000000<br>4194304</dl> | 
-| 0x281,0b1010101111001101| <dl>REG<br>HEX<br>BIN<br>DEC</dl> | <dl>0x281<br>0x400000<br>10000000000000000000000<br>4194304</dl> | 
+| 0x281,0b1010101111001101| <dl>REG<br>HEX<br>BIN<br>DEC</dl>|<dl>0x281<br>0x400000<br>10000000000000000000000<br>4194304</dl> | 
 | 0x281,43981| <dl>REG<br>HEX<br>BIN<br>DEC</dl> | <dl>0x281<br>0x400000<br>10000000000000000000000<br>4194304</dl> | 
 | AIGAIN,0xABCD| <dl>REG<br>HEX<br>BIN<br>DEC</dl> |<dl>0x281<br>0x400000<br>10000000000000000000000<br>4194304</dl> | 
 |AIGAIN,43981| <dl>REG<br>HEX<br>BIN<br>DEC</dl> |<dl>0x281<br>0x400000<br>10000000000000000000000<br>4194304</dl> |
-
-***
-
-
-
-
-
-
 
 ***
 
@@ -119,12 +111,37 @@ Beispiele:
 ### ESP8266_1032096/ADE7953/Control/_readBit_ ADE7953-Register,Bit
 Liest ein Bit eines Registers des ADE7953.
 Das Register kann sowohl Hexadezimal, als auch Binär, Dezimal oder mit Registernamen angesprochen werden.
+
 Als Ergebnis des readings published der ESP8266 vier Topics:
 
-`ESP8266_1032096/ADE7953/Last_RW` - Register des letzten readings     
-`ESP8266_1032096/ADE7953/Last_RW/BIN` - Binärwertwert des letzten readings     
-`ESP8266_1032096/ADE7953/Last_RW/Bit` - Bitnummer des gelesenes Bits     
-`ESP8266_1032096/ADE7953/Last_RW/value` - Wert des gelesenen Bits     
+|Topic|Inhalt|
+| :--- | :--- |
+|ESP8266_1032096/ADE7953/Last_RW|Register des letzten readings|     
+|ESP8266_1032096/ADE7953/Last_RW/BIN|Binärwertwert des letzten readings|     
+|ESP8266_1032096/ADE7953/Last_RW/Bit|Bitnummer des gelesenes Bits|     
+|ESP8266_1032096/ADE7953/Last_RW/value|Wert des gelesenen Bits|     
+
+|Payload|Payload|
+| :--- | :--- |
+|![](https://github.com/Pfannex/ADE7953_Breakoutboard/blob/master/Pics/readBit_publish.PNG)|![](https://github.com/Pfannex/ADE7953_Breakoutboard/blob/master/Pics/readBit_return.PNG)|
+
+ 
+Beispiele:   
+
+|Payload|Type|Payload|
+| :--- | ---: | :--- |
+| 0x281,2| <dl>REG<br>BIN<br>Bit<br>value</dl> | <dl>0x281<br>0x400000<br>10000000000000000000000<br>4194304</dl> | 
+| AIGAIN,2| <dl>REG<br>BIN<br>Bit<br>value</dl> |<dl>0x281<br>0x400000<br>10000000000000000000000<br>4194304</dl> | 
+
+
+
+
+
+
+
+
+***
+
  
 Beispiele:   
 
