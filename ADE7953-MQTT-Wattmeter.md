@@ -69,15 +69,14 @@ Beispiele:
 
 |Payload|Type|Payload|
 | :--- | ---: | :--- |
-| `0x281`   | <dl>REG<br>HEX<br>BIN<br>DEC</dl> | <dl>0x281<br>0x400000<br>10000000000000000000000<br>4194304</dl> | 
-| `0b1010000001`| <dl>REG<br>HEX<br>BIN<br>DEC</dl> | <dl>0x281<br>0x400000<br>10000000000000000000000<br>4194304</dl> | 
-| `641`     | <dl>REG<br>HEX<br>BIN<br>DEC</dl> | <dl>0x281<br>0x400000<br>10000000000000000000000<br>4194304</dl> | 
-| `AIGAIN`     | <dl>REG<br>HEX<br>BIN<br>DEC</dl> |<dl>0x281<br>0x400000<br>10000000000000000000000<br>4194304</dl> | 
+| 0x281| <dl>REG<br>HEX<br>BIN<br>DEC</dl> | <dl>0x281<br>0x400000<br>10000000000000000000000<br>4194304</dl> | 
+| 0b1010000001`| <dl>REG<br>HEX<br>BIN<br>DEC</dl> | <dl>0x281<br>0x400000<br>10000000000000000000000<br>4194304</dl> | 
+| 641| <dl>REG<br>HEX<br>BIN<br>DEC</dl> | <dl>0x281<br>0x400000<br>10000000000000000000000<br>4194304</dl> | 
+| AIGAIN| <dl>REG<br>HEX<br>BIN<br>DEC</dl> |<dl>0x281<br>0x400000<br>10000000000000000000000<br>4194304</dl> | 
 
 ***
 
 ### _write_
-### ESP8266_1032096/ADE7953/Control/_read_ ADE7953-Register
 ### ESP8266_1032096/ADE7953/Control/_write_ ADE7953-Register,Wert
 Schreibt einen Wert in ein Registers des ADE7953.
 Das Register und der Registerwert können sowohl Hexadezimal, als auch Binär oder Dezimal angegeben werden.
@@ -100,55 +99,19 @@ Beispiele:
 
 |Payload|Type|Payload|
 | :--- | ---: | :--- |
-| `0x281`   | <dl>REG<br>HEX<br>BIN<br>DEC</dl> | <dl>0x281<br>0x400000<br>10000000000000000000000<br>4194304</dl> | 
-| `0b1010000001`| <dl>REG<br>HEX<br>BIN<br>DEC</dl> | <dl>0x281<br>0x400000<br>10000000000000000000000<br>4194304</dl> | 
-| `641`     | <dl>REG<br>HEX<br>BIN<br>DEC</dl> | <dl>0x281<br>0x400000<br>10000000000000000000000<br>4194304</dl> | 
-| `AIGAIN`     | <dl>REG<br>HEX<br>BIN<br>DEC</dl> |<dl>0x281<br>0x400000<br>10000000000000000000000<br>4194304</dl> | 
+| 0x281,0xABCD| <dl>REG<br>HEX<br>BIN<br>DEC</dl> | <dl>0x281<br>0x400000<br>10000000000000000000000<br>4194304</dl> | 
+| 0x281,0b1010101111001101| <dl>REG<br>HEX<br>BIN<br>DEC</dl> | <dl>0x281<br>0x400000<br>10000000000000000000000<br>4194304</dl> | 
+| 0x281,43981| <dl>REG<br>HEX<br>BIN<br>DEC</dl> | <dl>0x281<br>0x400000<br>10000000000000000000000<br>4194304</dl> | 
+| AIGAIN,0xABCD| <dl>REG<br>HEX<br>BIN<br>DEC</dl> |<dl>0x281<br>0x400000<br>10000000000000000000000<br>4194304</dl> | 
+|AIGAIN,43981| <dl>REG<br>HEX<br>BIN<br>DEC</dl> |<dl>0x281<br>0x400000<br>10000000000000000000000<br>4194304</dl> |
 
 ***
 
-|Payload|Type|Payload|
-| :--- | ---: | :--- |
-|0x281,0xABCD| <dl>REG<br>HEX<br>BIN<br>DEC</dl> |<dl>0xABCD<br>1010101111001101<br>43981</dl>| 
-|0x281,0b1010101111001101| <dl>REG<br>HEX<br>BIN<br>DEC</dl> |<dl>0xABCD<br>1010101111001101<br>43981</dl>| 
-|0x281,43981| <dl>REG<br>HEX<br>BIN<br>DEC</dl> |<dl>0xABCD<br>1010101111001101<br>43981</dl>| 
-|AIGAIN,0xABCD| <dl>REG<br>HEX<br>BIN<br>DEC</dl> |<dl>0xABCD<br>1010101111001101<br>43981</dl>| 
-|AIGAIN,43981| <dl>REG<br>HEX<br>BIN<br>DEC</dl> |<dl>0xABCD<br>1010101111001101<br>43981</dl>| 
 
 
 
 
 
-
-
-
-
-
-
-
-
-
-### _write_
-### ESP8266_1032096/ADE7953/Control/_write_ ADE7953-Register,Wert
-Schreibt einen Wert in ein Registers des ADE7953.
-Das Register und der Registerwert können sowohl Hexadezimal, als auch Binär oder Dezimal angegeben werden.
-Zusätzlich kann auch der Registername verwendet werden.
-Als Ergebnis des writings published der ESP8266 vier Topics:
-
-|ESP8266_1032096/ADE7953/Last_RW|Register des letzten writings|      
-|ESP8266_1032096/ADE7953/Last_RW/HEX|Hexadezimalwert des letzten writings|      
-|ESP8266_1032096/ADE7953/Last_RW/BIN|Binärwertwert des letzten writings|     
-|ESP8266_1032096/ADE7953/Last_RW/DEC|Dezimalwert des letzten writings|     
- 
-Beispiele:   
-
-| MQTT-payload | ESP8266 publish ESP8266_1032096/ADE7953/Last_RW/HEX (BIN, DEC)|
-| :---         |          ---: |
-| `0x281,0xABCD`   | 0xABCD (1010101111001101, 43981| 
-| `0x281,0b1010101111001101`     | 0xABCD (1010101111001101, 43981| 
-| `0x281,43981`     | 0xABCD (1010101111001101, 43981| 
-| `AIGAIN,0xABCD`     | 0xABCD (1010101111001101, 43981| 
-| `AIGAIN,43981`     | 0xABCD (1010101111001101, 43981| 
 
 ***
 
