@@ -8,6 +8,7 @@ Zur permanenten Speicherung der WiFi-/ und ADE7953Register-Konfiguration sind im
 |MyFile.json|Eigene Daten|   
 
 Die json-Files können über die Arduino-IDE mit diesem Tool direkt hochgeladen weden.
+
 [Arduino ESP8266 filesystem uploader](https://github.com/esp8266/arduino-esp8266fs-plugin)  
 
 
