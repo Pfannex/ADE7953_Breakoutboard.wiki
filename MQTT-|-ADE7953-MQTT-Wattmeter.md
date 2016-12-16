@@ -162,6 +162,31 @@ Beispiele:
 | AIGAIN,3,0| <dl>REG<br>HEX<br>BIN<br>DEC</dl> | <dl>0x281<br>0x33<br>110011<br>51</dl> | 
 
 ***
+
+### _init_
+### ESP8266_1032096/ADE7953/Control/_init_
+
+***
+
+### _updateTime_
+### ESP8266_1032096/ADE7953/Control/_updateTime_
+
+***
+
+### _saveConfig_
+### ESP8266_1032096/ADE7953/Control/_saveConfig_
+
+***
+
+### _setDefault_
+### ESP8266_1032096/ADE7953/Control/_setDefault_
+
+
+
+
+
+
+***
 # ESP8266-Configuration
 
 ***
