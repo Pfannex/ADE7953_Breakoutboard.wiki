@@ -12,4 +12,5 @@ Die Ankopplung der Leistungsmessgrößen erfolgt zu einem späteren Zeitpunkt.
 
 [FileSystem](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/FileSystem-%7C-ADE7953-MQTT-Wattmeter)
 
+[OTA](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/OTA-%7C-ADE7953-MQTT-Wattmeter)
 
