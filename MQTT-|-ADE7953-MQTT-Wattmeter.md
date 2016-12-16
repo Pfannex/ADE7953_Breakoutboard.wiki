@@ -135,6 +135,33 @@ Beispiele:
 
 ***
 
+### _writeBit_
+### ESP8266_1032096/ADE7953/Control/_writeBit_ ADE7953-Register,Bit,value
+Schreibt ein Bit eines Registers des ADE7953.
+Das Register kann sowohl Hexadezimal, als auch Binär, Dezimal oder mit Registernamen angesprochen werden.
+
+Als Ergebnis des writings published der ESP8266 vier Topics:
+
+|Topic|Inhalt|
+| :--- | :--- |
+|ESP8266_1032096/ADE7953/Last_RW|Register des letzten writings|      
+|ESP8266_1032096/ADE7953/Last_RW/HEX|Hexadezimalwert des letzten writings|      
+|ESP8266_1032096/ADE7953/Last_RW/BIN|Binärwertwert des letzten writings|     
+|ESP8266_1032096/ADE7953/Last_RW/DEC|Dezimalwert des letzten writings|     
+
+|Payload|Payload|
+| :--- | :--- |
+|![](https://github.com/Pfannex/ADE7953_Breakoutboard/blob/master/Pics/writeBit_publish.PNG)|![](https://github.com/Pfannex/ADE7953_Breakoutboard/blob/master/Pics/writeBit_return.PNG)|
+
+ 
+Beispiele:   
+
+|Payload|Type|Payload|
+| :--- | ---: | :--- |
+| 0x281,2,1| <dl>REG<br>HEX<br>BIN<br>DEC</dl> | <dl>0x281<br>0x37<br>110111<br>55</dl> |
+| AIGAIN,3,0| <dl>REG<br>HEX<br>BIN<br>DEC</dl> | <dl>0x281<br>0x33<br>110011<br>51</dl> | 
+
+***
 # ESP8266-Configuration
 
 ***
