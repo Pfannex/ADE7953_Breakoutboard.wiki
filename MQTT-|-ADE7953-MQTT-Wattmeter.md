@@ -192,10 +192,25 @@ Die Dafaultkonfiguration wird auch automatisch im Flash gespeichert.
 
 # Messwerte auslesen
 Die folgenden Messwerte werden zyklisch vom ESP8266 übertragen.
-Der Übertragungsintervall ist einstellbar:
-``
+Der [Übertragungsintervall](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/MQTT-%7C-ADE7953-MQTT-Wattmeter#updatetime) ist einstellbar.
 
+Folgende Messwerte werden übertragen:
+|Messwert|Datentyp|Einheit|
+| :--- | ---: | :--- |
+| RMS Spannung [V]| uint32 | V |
+| RMS Strom A [IA]| uint32 | A |
+| RMS Strom B [IB]| uint32 | A |
 
+Die Momentanmesswerte (instantaneous) werden nur auf Anforderung übertragen.
+Vom ESP8266 werden die letzten 50 Momentanwerte übertragen.
+|Topic|Inhalt|
+| :--- | :--- |
+|ESP8266_1032096/ADE7953/getValues/V_INST|Anforderung der INST-Werte|     
+
+Folgende Messwerte werden übertragen:
+|Messwert|Datentyp|Einheit|
+| :--- | ---: | :--- |
+| INST Spannung [V]| int32 | V |
 
 
 
