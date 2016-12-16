@@ -203,9 +203,10 @@ Folgende Messwerte werden übertragen:
 
 Die Momentanmesswerte (instantaneous) werden nur auf Anforderung übertragen.
 Vom ESP8266 werden die letzten 50 Momentanwerte übertragen.
+
 |Topic|Inhalt|
 | :--- | :--- |
-|ESP8266_1032096/ADE7953/getValues/V_INST|Anforderung der INST-Werte|     
+|ESP8266_1032096/ADE7953/getValues/V_INST | Anforderung der INST-Werte|     
 
 Folgende Messwerte werden übertragen:
 |Messwert|Datentyp|Einheit|
