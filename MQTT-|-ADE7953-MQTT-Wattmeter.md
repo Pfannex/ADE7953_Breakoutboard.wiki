@@ -20,7 +20,7 @@ ESP8266_1032096
     * [/updateTime](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/MQTT-%7C-ADE7953-MQTT-Wattmeter#updatetime)
     * [/saveConfig](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/MQTT-%7C-ADE7953-MQTT-Wattmeter#saveconfig)
     * [/setDefault](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/MQTT-%7C-ADE7953-MQTT-Wattmeter#setdefault)
-  * /getValues
+  * [/getValues](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/MQTT-%7C-ADE7953-MQTT-Wattmeter#messwerte-auslesen)
     * /V_INST
 
 Folgende Topics werden vom ESP8266 **published**:
@@ -33,7 +33,7 @@ ESP8266_1032096
     * /DEC
     * /Bit
     * /value
-  * /values
+  * [/values](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/MQTT-%7C-ADE7953-MQTT-Wattmeter#messwerte-auslesen)
     * /V_RMS
     * /IA_RMS
     * /IB_RMS
