@@ -165,26 +165,28 @@ Beispiele:
 
 ### _init_
 ### ESP8266_1032096/ADE7953/Control/_init_
+Führt einen Hardwarereset des ADE7953 durch und startet die Initialisierungsroutine.
 
 ***
 
 ### _updateTime_
-### ESP8266_1032096/ADE7953/Control/_updateTime_
+### ESP8266_1032096/ADE7953/Control/_updateTime_ Time[ms]
+Ändert den Pushintervall der Messwerte.
+Dieser Wert wird automatisch im Flash gespeichert und bleibt nach einem Reboot erhalten.
 
 ***
 
 ### _saveConfig_
 ### ESP8266_1032096/ADE7953/Control/_saveConfig_
+Speicher die geänderten Registerwerte im Flash.
+Nach einem Reboot werden die gespeicherten Registerwerte automatisch wieder in den ADE7953 geschrieben.
 
 ***
 
 ### _setDefault_
 ### ESP8266_1032096/ADE7953/Control/_setDefault_
-
-
-
-
-
+Alle Registerwerte werden wieder auf Standard gesetzt.
+Die Dafaultkonfiguration wird auch automatisch im Flash gespeichert.
 
 ***
 # ESP8266-Configuration
