@@ -195,6 +195,7 @@ Die folgenden Messwerte werden zyklisch vom ESP8266 übertragen.
 Der [Übertragungsintervall](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/MQTT-%7C-ADE7953-MQTT-Wattmeter#updatetime) ist einstellbar.
 
 Folgende Messwerte werden übertragen:
+
 |Messwert|Datentyp|Einheit|
 | :--- | ---: | :--- |
 | RMS Spannung [V]| uint32 | V |
