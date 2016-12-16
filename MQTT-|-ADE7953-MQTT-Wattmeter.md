@@ -209,9 +209,10 @@ Vom ESP8266 werden die letzten 50 Momentanwerte übertragen.
 |ESP8266_1032096/ADE7953/getValues/V_INST | Anforderung der INST-Werte|     
 
 Folgende Messwerte werden übertragen:
+
 |Messwert|Datentyp|Einheit|
 | :--- | ---: | :--- |
-| INST Spannung [V]| int32 | V |
+| INST Spannung [V] | int32 | V |
 
 
 
