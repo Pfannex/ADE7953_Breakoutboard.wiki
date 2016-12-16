@@ -189,23 +189,11 @@ Alle Registerwerte werden wieder auf Standard gesetzt.
 Die Dafaultkonfiguration wird auch automatisch im Flash gespeichert.
 
 ***
-# ESP8266-Configuration
-
-***
-
-# File System
-
-***
 
 # Messwerte auslesen
-
-***
-
-# OTA
-
-
-
-
+Die folgenden Messwerte werden zyklisch vom ESP8266 übertragen.
+Der Übertragungsintervall ist einstellbar:
+``
 
 
 
