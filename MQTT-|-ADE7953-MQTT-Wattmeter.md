@@ -216,7 +216,8 @@ Die Dafaultkonfiguration wird auch automatisch im Flash gespeichert.
 ***
 
 ### _getValues_
-### ESP8266_1032096/ADE7953/Control/_getValues_
+### ESP8266_1032096/ADE7953/Control/_getValues_ samples
+Mit ../getValues/V_INST
 
 
 
