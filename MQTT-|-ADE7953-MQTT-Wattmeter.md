@@ -261,6 +261,24 @@ Folgende Messwerte werden übertragen:
 |IA_RMSrel | RMS Strom A %-Messbereich | uint32 | 
 |IB_RMS | RMS Strom B | uint32 |
 |IB_RMSrel | RMS Strom B %-Messbereich | uint32 | 
+| PFA | Wirkleistungsfaktor A cosPHI | int32 |
+| PFB | Wirkleistungsfaktor B cosPHI | int32 |
+| ANGLE_A | Phasenwinkel IA cosPHI [°] | int32 |
+| ANGLE_B | Phasenwinkel IB cosPHI [°] | int32 |
+| PERIOD | Periodendauer der Spannung | uint32 |
+| FREQUENZ | Frequenz der Spannung | uint32 |
+| P_A | Wirkleistung A | int32 |
+| P_Arel | Wirkleistung A %-Messbereich | int32 |
+| Q_A | Blindleistung A | int32 |
+| Q_Arel | Blindleistung A %-Messbereich | int32 |
+| S_A | Scheinleistung A | int32 |
+| S_Arel | Scheinleistung A %-Messbereich | int32 |
+| P_B | Wirkleistung B | int32 |
+| P_Brel | Wirkleistung B %-Messbereich | int32 |
+| Q_B | Blindleistung B | int32 |
+| Q_Brel | Blindleistung B %-Messbereich | int32 |
+| S_B | Scheinleistung B | int32 |
+| S_Brel | Scheinleistung B %-Messbereich | int32 |
 
 
 
