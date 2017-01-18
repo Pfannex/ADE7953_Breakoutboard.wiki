@@ -6,11 +6,15 @@ Hierzu kann die Wechselspannungsquelle mit einem Spannungsteiler und einem Poti 
 
 Zur Vereinfachung der Berechnungen kann dieses [Excel-Sheet](https://github.com/Pfannex/ADE7953_Breakoutboard/raw/master/_Datasheet/calibration.xls) genutzt werden:
 
-***
+***   
 ### _Kalibrierung der RMS-Werte_
 Die Kalibrierung der der RMS-Messwerte hat keinen Einfluss auf die Kalibrierung der Leistungsmesswerte.
-
-### Einstellen der Eingangsempfindlichkeit des Messeingangs [V, IA, IB]
+   
+   
+***  
+   
+   
+### Einstellen der Eingangsempfindlichkeit der Messeingänge [V, IA, IB]
 Die Eingangsempfindlichkeit der 3 Messeingänge [V, IA, IB] wird über die PGA_x Register eingestellt.
 
 ![](https://github.com/Pfannex/ADE7953_Breakoutboard/blob/master/Pics/PGA.PNG)
@@ -35,6 +39,12 @@ darf aber maximal mit einem Peak von 250mV beaufschlagt werden.
 Dafür kann der IA-Input als einziger mit einer Eingangsempfindlichkeit von peak 22,7mV genutzt werden.
 
 **Momentan würde wahrscheinlich ich ein Gain von 2 (+/-250mV) für sinnvoll erachten.**
+   
+   
+
+***
+   
+   
 
 ### Vergleich der SOLL-/ und IST-Werte [V, IA, IB]
 Die Eingangsempfindlichkeit der 3 Messeingänge [V, IA, IB] wird über die PGA_x Register eingestellt.
