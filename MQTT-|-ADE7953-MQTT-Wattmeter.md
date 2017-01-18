@@ -225,7 +225,25 @@ Ohne Angabe der Samples werden als default 50 Momentanwerte übertragen.
 
 | Topic | Inhalt |
 | :--- | :--- |
-| ESP8266_1032096/ADE7953/getValues/V_INST | Anforderung der INST-Werte|     
+| ESP8266_1032096/ADE7953/getValues/V_INST | Anforderung von 50 Samples [default]|     
+| ESP8266_1032096/ADE7953/getValues/IA_INST 50 | Anforderung von 50 Samples|     
+| ESP8266_1032096/ADE7953/getValues/IB_INST 150 | Anforderung von 100 Samples [MAX]|     
+
+Die Wertepaare werden in folgendem Format übertragen:
+
+| TimeStamp [ms],Value |
+|0.01,0.11460|
+|0.85,0.12829|
+|1.69,0.13374|
+|2.53,0.13490|
+|3.37,0.12956|
+|4.21,0.10296|
+|5.05,0.07207|
+|5.89,0.03806|
+|6.73,0.00816|
+|7.57,-0.02685|
+
+
 
 Folgende Messwerte werden übertragen:
 
