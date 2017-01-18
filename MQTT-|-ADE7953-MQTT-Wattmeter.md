@@ -216,8 +216,22 @@ Die Dafaultkonfiguration wird auch automatisch im Flash gespeichert.
 ***
 
 ### _getValues_
-### ESP8266_1032096/ADE7953/Control/_getValues_ samples
-Mit ../getValues/V_INST
+### ESP8266_1032096/ADE7953/Control/_getValues_ samples [default=50]
+Die Momentanmesswerte (instantaneous) werden nur auf Anforderung übertragen.
+Vom ESP8266 werden dann die letzten Momentanwerte übertragen.
+Die Anzahl der angeforderten Momentanwerte kann über das Value _samples_ eingestellt werden.
+Die maximale Anzahl von Samples ist auf 100-Samples beschränkt.
+Ohne Angabe der Samples werden als default 50 Momentanwerte übertragen.
+
+| Topic | Inhalt |
+| :--- | :--- |
+| ESP8266_1032096/ADE7953/getValues/V_INST | Anforderung der INST-Werte|     
+
+Folgende Messwerte werden übertragen:
+
+|Messwert|Datentyp|Einheit|
+| :--- | ---: | :--- |
+| INST Spannung [V] | int32 | V |
 
 
 
@@ -235,18 +249,6 @@ Folgende Messwerte werden übertragen:
 | RMS Strom A [IA]| uint32 | A |
 | RMS Strom B [IB]| uint32 | A |
 
-Die Momentanmesswerte (instantaneous) werden nur auf Anforderung übertragen.
-Vom ESP8266 werden die letzten 50 Momentanwerte übertragen.
-
-| Topic | Inhalt |
-| :--- | :--- |
-| ESP8266_1032096/ADE7953/getValues/V_INST | Anforderung der INST-Werte|     
-
-Folgende Messwerte werden übertragen:
-
-|Messwert|Datentyp|Einheit|
-| :--- | ---: | :--- |
-| INST Spannung [V] | int32 | V |
 
 
 
