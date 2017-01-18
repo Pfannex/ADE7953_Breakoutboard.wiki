@@ -37,9 +37,32 @@ ESP8266_1032096
     * /value
   * [/values](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/MQTT-%7C-ADE7953-MQTT-Wattmeter#messwerte-auslesen)
     * /V_RMS
+    * /V_RMSrel
     * /IA_RMS
+    * /IA_RMSrel
     * /IB_RMS
+    * /IB_RMSrel
+    * /PFA
+    * /PFB
+    * /ANGLE_A
+    * /ANGLE_B
+    * /PERIOD
+    * /FREQUENZ
+    * /P_A
+    * /P_Arel
+    * /Q_A
+    * /Q_Arel
+    * /S_A
+    * /A_Arel
+    * /P_B
+    * /P_Brel
+    * /Q_B
+    * /Q_Brel
+    * /S_B
+    * /S_Brel
     * /V_INST
+    * /IA_INST
+    * /IB_INST
 
 ***
 ### _Reboot_
