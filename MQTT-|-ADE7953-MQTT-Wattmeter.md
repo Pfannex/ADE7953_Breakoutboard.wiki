@@ -215,6 +215,13 @@ Die Dafaultkonfiguration wird auch automatisch im Flash gespeichert.
 
 ***
 
+### _getValues_
+### ESP8266_1032096/ADE7953/Control/_getValues_
+
+
+
+***
+
 # Messwerte auslesen
 Die folgenden Messwerte werden zyklisch vom ESP8266 übertragen.
 Der [Übertragungsintervall](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/MQTT-%7C-ADE7953-MQTT-Wattmeter#updatetime) ist einstellbar.
