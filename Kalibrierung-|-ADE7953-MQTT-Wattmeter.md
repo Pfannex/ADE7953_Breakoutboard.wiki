@@ -38,7 +38,7 @@ Der IA-Input kann zwar mit einem Gain von 1 genutzt werden,
 darf aber maximal mit einem Peak von 250mV beaufschlagt werden.
 Dafür kann der IA-Input als einziger mit einer Eingangsempfindlichkeit von peak 22,7mV genutzt werden.
 
-**Momentan würde wahrscheinlich ich ein Gain von 2 (+/-250mV) für sinnvoll erachten.**
+**Momentan würde och wahrscheinlich ein Gain von 2 (+/-250mV) für sinnvoll erachten.**
    
    
 
@@ -47,7 +47,13 @@ Dafür kann der IA-Input als einziger mit einer Eingangsempfindlichkeit von peak
    
 
 ### Vergleich der SOLL-/ und IST-Werte [V, IA, IB]
-Die Eingangsempfindlichkeit der 3 Messeingänge [V, IA, IB] wird über die PGA_x Register eingestellt.
+Für die Aufnahme der Vergleichsmesswerte müssen die Eingangsspannung und  
+der Istwert des Topics .../values/V_RMS [IA_RMS, IB_RMS] möglichst ohne Zeitversatz abgelesen werden.
+Hierfür kann z.B. das Messgerät beobachtet werden und zeitgleich mit dem Ablesen des Messwertes  
+Der Reset-Button am WeMos betätigt und gehalten werden. Dadurch werden keine weiteren Messwerte mehr  
+"gepublised" und der zugehörige IST-Wert kann bequem abgelesen werden.  
+
+ 
 
 
 
