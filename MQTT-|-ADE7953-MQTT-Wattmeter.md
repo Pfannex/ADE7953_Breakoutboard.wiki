@@ -229,7 +229,7 @@ Ohne Angabe der Samples werden als default 50 Momentanwerte übertragen.
 | ESP8266_1032096/ADE7953/getValues/IA_INST 50 | Anforderung von 50 Samples|     
 | ESP8266_1032096/ADE7953/getValues/IB_INST 150 | Anforderung von 100 Samples [MAX]|     
 
-Die Übertragenen Messwerte liegen im Format int32 vor
+Die Übertragenen Messwerte liegen im Format int32 vor.
 Die Wertepaare werden in folgendem Format übertragen:
 
 | TimeStamp [ms],Value | 
@@ -253,11 +253,14 @@ Der [Übertragungsintervall](https://github.com/Pfannex/ADE7953_Breakoutboard/wi
 
 Folgende Messwerte werden übertragen:
 
-|Messwert|Datentyp|Einheit|
-| :--- | ---: | :--- |
-| RMS Spannung [V]| uint32 | V |
-| RMS Strom A [IA]| uint32 | A |
-| RMS Strom B [IB]| uint32 | A |
+|Topic|Messwert|Datentyp|
+| :--- | :--- | ---: |
+|V_RMS | RMS Spannung | uint32 |
+|V_RMSrel | RMS Spannung %-Messbereich | uint32 | 
+|IA_RMS | RMS Strom A | uint32 |
+|IA_RMSrel | RMS Strom A %-Messbereich | uint32 | 
+|IB_RMS | RMS Strom B | uint32 |
+|IB_RMSrel | RMS Strom B %-Messbereich | uint32 | 
 
 
 
