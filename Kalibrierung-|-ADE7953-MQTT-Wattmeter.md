@@ -23,15 +23,21 @@ Gemäß Datenblatt werden diese 100% in DEZ 9.032.007 Bits aufgelöst!
 
 | Gain | Full-Scale | RMS Input | RMS-Register | Endbereich |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | +-500mV | 353,55mV | 9.032.007 | 100% |
-| 2 | +-250mV | 176,78mV | 9.032.007 | 100% |
-| 4 | +-125mV | 88,39mV | 9.032.007 | 100% |
-| 8 | +-62,5mV | 44,19,55mV | 9.032.007 | 100% |
-| 16 | +-31,25mV | 22,10mV | 9.032.007 | 100% |
-| 22 | +-22,7mV | 16,05mV | 9.032.007 | 100% |
+| 1 | +/-500mV | 353,55mV | 9.032.007 | 100% |
+| 2 | +/-250mV | 176,78mV | 9.032.007 | 100% |
+| 4 | +/-125mV | 88,39mV | 9.032.007 | 100% |
+| 8 | +/-62,5mV | 44,19,55mV | 9.032.007 | 100% |
+| 16 | +/-31,25mV | 22,10mV | 9.032.007 | 100% |
+| 22 | +/-22,7mV | 16,05mV | 9.032.007 | 100% |
 
+Der IA-Input kann zwar mit einem Gain von 1 genutzt werden,  
+darf aber maximal mit einem Peak von 250mV beaufschlagt werden.
+Dafür kann der IA-Input als einziger mit einer Eingangsempfindlichkeit von peak 22,7mV genutzt werden.
 
+**Momentan würde wahrscheinlich ich ein Gain von 2 (+/-250mV) für sinnvoll erachten.**
 
+### Vergleich der SOLL-/ und IST-Werte [V, IA, IB]
+Die Eingangsempfindlichkeit der 3 Messeingänge [V, IA, IB] wird über die PGA_x Register eingestellt.
 
 
 
