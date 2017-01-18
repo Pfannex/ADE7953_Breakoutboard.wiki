@@ -10,9 +10,10 @@ Zur Vereinfachung der Berechnungen kann dieses [Excel-Sheet](https://github.com/
 ### _Kalibrierung der RMS-Werte_
 Die Kalibrierung der der RMS-Messwerte hat keinen Einfluss auf die Kalibrierung der Leistungsmesswerte.
 
-1. Einstellen der Eingangsempfindlichkeit des Messeingangs [V, IA, IB]
-fwef
-rttr
+1. **Einstellen der Eingangsempfindlichkeit des Messeingangs [V, IA, IB]**
+Die Eingangsempfindlichkeit der 3 Messeingänge [V, IA, IB] wird über die PGA_x Register eingestellt.
+2. re
+
 
 ![](https://github.com/Pfannex/ADE7953_Breakoutboard/blob/master/Pics/Cal_RMS.PNG)
 
