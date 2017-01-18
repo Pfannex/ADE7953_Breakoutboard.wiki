@@ -10,9 +10,29 @@ Zur Vereinfachung der Berechnungen kann dieses [Excel-Sheet](https://github.com/
 ### _Kalibrierung der RMS-Werte_
 Die Kalibrierung der der RMS-Messwerte hat keinen Einfluss auf die Kalibrierung der Leistungsmesswerte.
 
-1. **Einstellen der Eingangsempfindlichkeit des Messeingangs [V, IA, IB]**
+### Einstellen der Eingangsempfindlichkeit des Messeingangs [V, IA, IB]
 Die Eingangsempfindlichkeit der 3 Messeingänge [V, IA, IB] wird über die PGA_x Register eingestellt.
-2. re
+
+![](https://github.com/Pfannex/ADE7953_Breakoutboard/blob/master/Pics/PGA.PNG)
+
+Die angegebene Eingansempfindlichkeiten sind "Full-Scale Differential" Werte.  
+So hat z.B. der Gain-Mode 2 einen Spitzenwert von +/-250mV.  
+Eine sinusförmige Wechselspannung mit einem RMS-Wert von 250mV / sqrt(2) (176,78mV)  
+entspricht somit Full-Skale, also 100% der möglichen Eingangsempfindlichkeit.
+Gemäß Datenblatt werden diese 100% in DEZ 9.032.007 Bits aufgelöst!
+
+| Gain | Full-Scale | RMS Input | RMS-Register | Endbereich |
+| :--- | :--- | :--- | :--- | :--- |
+| 1 | +-500mV | 353,55mV | 9.032.007 | 100% |
+| 2 | +-250mV | 176,78mV | 9.032.007 | 100% |
+| 4 | +-125mV | 88,39mV | 9.032.007 | 100% |
+| 8 | +-62,5mV | 44,19,55mV | 9.032.007 | 100% |
+| 16 | +-31,25mV | 22,10mV | 9.032.007 | 100% |
+| 22 | +-22,7mV | 16,05mV | 9.032.007 | 100% |
+
+
+
+
 
 
 ![](https://github.com/Pfannex/ADE7953_Breakoutboard/blob/master/Pics/Cal_RMS.PNG)
