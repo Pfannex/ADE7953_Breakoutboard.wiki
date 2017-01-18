@@ -6,10 +6,11 @@ Hierzu kann die Wechselspannungsquelle mit einem Spannungsteiler und einem Poti 
 
 Zur Vereinfachung der Berechnungen kann dieses [Excel-Sheet](https://github.com/Pfannex/ADE7953_Breakoutboard/raw/master/_Datasheet/calibration.xls) genutzt werden:
 
-
 ***
 ### _Kalibrierung der RMS-Werte_
 Die Kalibrierung der der RMS-Messwerte hat keinen Einfluss auf die Kalibrierung der Leistungsmesswerte.
+
+
 
 
 
