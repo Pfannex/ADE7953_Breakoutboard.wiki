@@ -22,6 +22,8 @@ ESP8266_1032096
     * [/setDefault](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/MQTT-%7C-ADE7953-MQTT-Wattmeter#setdefault)
   * /getValues
     * /V_INST
+    * /IA_INST
+    * /IB_INST
 
 Folgende Topics werden vom ESP8266 **published**:
 
