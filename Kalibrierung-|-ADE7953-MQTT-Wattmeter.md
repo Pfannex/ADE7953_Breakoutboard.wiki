@@ -4,11 +4,15 @@ Für die Kalibrierung des ADE7953 wir zum Einen eine stabile Wechselspannungsque
 Die zum Kalibrieren benötigte Messspannung muss im Bereich von 0-200mV möglichst fein regelbar sein.
 Hierzu kann die Wechselspannungsquelle mit einem Spannungsteiler und einem Poti herunter gesetzt werden.
 
+Zur Vereinfachung der Berechnungen kann dieses [Excel-Sheet](https://github.com/Pfannex/ADE7953_Breakoutboard/raw/master/_Datasheet/calibration.xls) genutzt werden:
+
 
 ***
-### _Reboot_
-### ESP8266_1032096/ESP8266/Control/_Reboot_
-Der ESP8266 führt einen Softreset durch.
+### _Kalibrierung der RMS-Werte_
+Die Kalibrierung der der RMS-Messwerte hat keinen Einfluss auf die Kalibrierung der Leistungsmesswerte.
+
+
+
 
 ***
 
