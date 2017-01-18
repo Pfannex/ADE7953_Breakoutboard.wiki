@@ -1,9 +1,4 @@
 # Kalibrierung
-
-
-
-
-
 Für die Kalibrierung des ADE7953 wir zum Einen eine stabile Wechselspannungsquelle zum Anderen ein Spannungsmessgerät mit einer möglichst guten Fehlerklasse benötigt.
 
 Die zum Kalibrieren benötigte Messspannung muss im Bereich von 0-200mV möglichst fein regelbar sein.
