@@ -232,6 +232,7 @@ Ohne Angabe der Samples werden als default 50 Momentanwerte übertragen.
 Die Wertepaare werden in folgendem Format übertragen:
 
 | TimeStamp [ms],Value |
+|:---|
 |0.01,0.11460|
 |0.85,0.12829|
 |1.69,0.13374|
