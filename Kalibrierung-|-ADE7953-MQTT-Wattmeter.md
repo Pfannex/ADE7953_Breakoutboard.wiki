@@ -124,17 +124,47 @@ Gemessen werden soll die Netzspannung in Höhe von 230VAC. Zum Einsatz kommt ein
 
 ***
 # **_Kalibrierung der Leistungsmesswerte_**
+***
 
+## Vergleich der SOLL-/ und IST-Werte [P, Q, S]
+Für die Aufnahme der Vergleichsmesswerte müssen die Eingangsspannung und  
+der Istwert des Topics .../values/V_RMS [IA_RMS, IB_RMS] möglichst ohne Zeitversatz abgelesen werden.  
+Hierfür kann z.B. das Messgerät beobachtet werden und zeitgleich mit dem Ablesen des Messwertes  
+der Reset-Button am WeMos betätigt und gehalten werden.  
+Dadurch werden keine weiteren Messwerte mehr an den MQTT-Broker gesendet   
+und der zugehörige IST-Wert kann bequem abgelesen werden.    
+ 
+Im Excel-Sheet können jetzt die Werte für:   
 
-
-
+1. **PGA_xx**  -  Der Wert für den PGA_xx des entsprechenden Kanals [V, IA, IB]
+2. **U RMS IST Ref.**  -  Der qualifiziert gemessene Wert der Eingangsspannung
+3. **U RMS IST ADE**  -  Der per MQTT ausgelesene RMS-Wert des entsprechenden Kanals [V, IA, IB] 
+  
+eingetragen werden.  
+Im Excel-Sheet kann jetzt die Messwertabweichung sowie der einzustellende GAIN-Wert  
+des entsprechenden Kanals abgelesen werden.
 
 ![](https://github.com/Pfannex/ADE7953_Breakoutboard/blob/master/Pics/Cal_Power.PNG)
 
-
-
-
 ***
+## Einstellung der GAIN-Werte
+Der im vorherigen Schritt ermittelte Gainwert ist in das entsprechende Register zu schreiben.  
 
-|Payload|Type|Payload|
-| :--- | ---: | :--- |
+|Input|Register|
+| :--- | :--- |
+|V|AVGAIN|
+|IA|AIGAIN|
+|IB|BIGAIN|
+
+Mit dem Gain-Register kann der Messwert um +/-50% korrigiert werden.  
+
+|Korrektur|RegisterValue|
+| :--- | :--- |
+|+50%|0x600000|
+|0%|0x400000 (default)|
+|-50%|0x200000|
+
+Die RMS-Values sind jetzt hinreichend kalibriert.
+Um die Genauigkeit bei kleinen Messwerten zu erreichen, kann zusätzlich noch ein Offsetabgleich durchgeführt werden.  
+[RMS Offsetabgleich]()
+
