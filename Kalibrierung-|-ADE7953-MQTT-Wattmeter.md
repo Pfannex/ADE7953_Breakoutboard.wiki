@@ -131,11 +131,14 @@ der entsprechenden Leistung abgelesen werden.
 ## Einstellung der GAIN-Werte
 Der im vorherigen Schritt ermittelte Gainwert ist in das entsprechende Register zu schreiben.  
 
-|Input|Register|
+|Messwert|Register|
 | :--- | :--- |
-|V|AVGAIN|
-|IA|AIGAIN|
-|IB|BIGAIN|
+|P_A|AWGAIN|
+|Q_A|AVARGAIN|
+|S_A|AVAGAIN|
+|P_B|BWGAIN|
+|Q_B|BVARGAIN|
+|S_B|BVAGAIN|
 
 Mit dem Gain-Register kann der Messwert um +/-50% korrigiert werden.  
 
@@ -145,7 +148,7 @@ Mit dem Gain-Register kann der Messwert um +/-50% korrigiert werden.
 |0%|0x400000 (default)|
 |-50%|0x200000|
 
-Die RMS-Values sind jetzt hinreichend kalibriert.
+Die Power-Values sind jetzt hinreichend kalibriert.
 Um die Genauigkeit bei kleinen Messwerten zu erreichen, kann zusätzlich noch ein Offsetabgleich durchgeführt werden.  
-[RMS Offsetabgleich]()
+[Power Offsetabgleich]()
 
