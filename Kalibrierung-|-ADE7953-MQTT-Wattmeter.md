@@ -103,12 +103,24 @@ Mit dem Gain-Register kann der Messwert um +/-50% korrigiert werden.
 |0%|0x400000 (default)|
 |-50%|0x200000|
 
-
- 
-
+Die RMS-Values sind jetzt hinreichend kalibriert.
+Um die Genauigkeit bei kleinen Messwerten zu erreichen, kann zusätzlich noch ein Offsetabgleich durchgeführt werden.  
+[RMS Offsetabgleich]()
 
 ***
 ## Einstellung der Übersetzungsfaktoren für die Anzeigewerte (k-Faktor)
+Der ADE7953 ist jetzt auf die Anzeige der sekundären Messwerte kalibriert.
+Um die übertragenen Messwerte in primären größen anzuzeigen gibt es für alle drei Inputs zusätzliche "Soft-Register".  
+Mit den Soft-Registern können die Faktoren für die Umrechnung der sekundären Messgrößen auf Primärwerte eingestellt werden.  
+
+|Input | Soft-Register|
+| :--- | :--- |
+|V|k_V|
+|IA|k_IA|
+|IB|k_IB|
+
+Beispiel:  
+Gemessen werden soll die Netzspannung in Höhe von 230VAC. Zum Einsatz kommt ein Spannungsteiler im Verhältnis 1500:1. Damit wird die angeschlossene primäre Netztspannung von 230VAC auf einen Sekundärwert von 230VAC / 1500 = 0,1533V umgesetzt. Demnach muss der sekundäre Messwert des ADE7953 mit dem k-Faktor 1500 multipliziert werden um die Anzeige des Primärwertes zu erreichen.
 
 ***
 # **_Kalibrierung der Leistungsmesswerte_**
