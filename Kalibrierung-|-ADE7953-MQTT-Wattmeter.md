@@ -37,14 +37,8 @@ Die Eingangsempfindlichkeit der 3 Messeingänge [V, IA, IB] wird über die PGA_x
  
 ![](https://github.com/Pfannex/ADE7953_Breakoutboard/blob/master/Pics/PGA.PNG)   
 
-Die angegebene Eingansempfindlichkeiten sind "Full-Scale Differential" Werte.  
-So hat z.B. der Gain-Mode 2 einen Spitzenwert von +/-250mV.  
-Eine sinusförmige Wechselspannung mit einem RMS-Wert von 250mV / sqrt(2) = 176,78mV  
-entspricht somit Full-Skale, also 100% der möglichen Eingangsempfindlichkeit.  
-Gemäß Datenblatt werden diese 100% in DEZ 9.032.007 Schritten aufgelöst,  
-was einer Auflösung von über 23 Bit entspricht!   
-   
-   
+Die angegebene Eingansempfindlichkeiten sind "Full-Scale Differential" Werte. So hat z.B. der Gain-Mode 2 einen Spitzenwert von +/-250mV. Eine sinusförmige Wechselspannung mit einem RMS-Wert von 250mV / sqrt(2) = 176,78mV entspricht somit Full-Skale, also 100% der möglichen Eingangsempfindlichkeit. Gemäß Datenblatt werden diese 100% in DEZ 9.032.007 Schritten aufgelöst, was einer Auflösung von über 23 Bit entspricht!   
+     
 | Gain | Full-Scale | RMS Input | RMS-Register | Skale-Level|
 | :--- | :--- | :--- | :--- | :--- |
 | 1 | +/-500mV | 353,55mV | 9.032.007 | 100% |
@@ -54,24 +48,14 @@ was einer Auflösung von über 23 Bit entspricht!
 | 16 | +/-31,25mV | 22,10mV | 9.032.007 | 100% |
 | 22 | +/-22,7mV | 16,05mV | 9.032.007 | 100% |
 
-Der IA-Input kann zwar mit einem Gain von 1 genutzt werden,  
-darf aber maximal mit einem Peak von 250mV beaufschlagt werden.  
-Dafür kann der IA-Input als einziger mit einer Eingangsempfindlichkeit von peak 22,7mV genutzt werden.
+Der IA-Input kann zwar mit einem Gain von 1 genutzt werden, darf aber maximal mit einem Peak von 250mV beaufschlagt werden. Dafür kann der IA-Input als einziger mit einer Eingangsempfindlichkeit von peak 22,7mV genutzt werden.  
 
 **Momentan würde ich wahrscheinlich ein Gain von 2 (+/-250mV) für sinnvoll erachten.**
 
 ***
 
 ## Vergleich der SOLL-/ und IST-Werte [V, IA, IB]
-Für die Aufnahme der Vergleichsmesswerte müssen die Eingangsspannung und  
-der Istwert des Topics .../values/V_RMS [IA_RMS, IB_RMS] möglichst ohne Zeitversatz abgelesen werden.  
-Hierfür kann z.B. das Messgerät beobachtet werden und zeitgleich mit dem Ablesen des Messwertes  
-der Reset-Button am WeMos betätigt und gehalten werden.  
-Dadurch werden keine weiteren Messwerte mehr an den MQTT-Broker gesendet   
-und der zugehörige IST-Wert kann bequem abgelesen werden.    
-   
-©  
-
+Für die Aufnahme der Vergleichsmesswerte müssen die Eingangsspannung und der Istwert des Topics .../values/V_RMS [IA_RMS, IB_RMS] möglichst ohne Zeitversatz abgelesen werden. Hierfür kann z.B. das Messgerät beobachtet werden und zeitgleich mit dem Ablesen des Messwertes der Reset-Button am WeMos betätigt und gehalten werden. Dadurch werden keine weiteren Messwerte mehr an den MQTT-Broker gesendet und der zugehörige IST-Wert kann bequem abgelesen werden.    
 
 Im Excel-Sheet können jetzt die Werte für:   
 
@@ -80,8 +64,7 @@ Im Excel-Sheet können jetzt die Werte für:
 3. **U RMS IST ADE**  -  Der per MQTT ausgelesene RMS-Wert des entsprechenden Kanals [V, IA, IB] 
   
 eingetragen werden.  
-Im Excel-Sheet kann jetzt die Messwertabweichung sowie der einzustellende GAIN-Wert  
-des entsprechenden Kanals abgelesen werden.
+Im Excel-Sheet kann jetzt die Messwertabweichung sowie der einzustellende GAIN-Wert des entsprechenden Kanals abgelesen werden.  
 
 ![](https://github.com/Pfannex/ADE7953_Breakoutboard/blob/master/Pics/Cal_RMS.PNG)
 
@@ -109,9 +92,7 @@ Um die Genauigkeit bei kleinen Messwerten zu erreichen, kann zusätzlich noch ei
 
 ***
 ## Einstellung der Übersetzungsfaktoren für die Anzeigewerte (k-Faktor)
-Der ADE7953 ist jetzt auf die Anzeige der sekundären Messwerte kalibriert.
-Um die übertragenen Messwerte in primären größen anzuzeigen gibt es für alle drei Inputs zusätzliche "Soft-Register".  
-Mit den Soft-Registern können die Faktoren für die Umrechnung der sekundären Messgrößen auf Primärwerte eingestellt werden.  
+Der ADE7953 ist jetzt auf die Anzeige der sekundären Messwerte kalibriert. Um die übertragenen Messwerte in primären größen anzuzeigen gibt es für alle drei Inputs zusätzliche "Soft-Register". Mit den Soft-Registern können die Faktoren für die Umrechnung der sekundären Messgrößen auf Primärwerte eingestellt werden.  
 
 |Input | Soft-Register|
 | :--- | :--- |
@@ -127,22 +108,20 @@ Gemessen werden soll die Netzspannung in Höhe von 230VAC. Zum Einsatz kommt ein
 ***
 
 ## Vergleich der SOLL-/ und IST-Werte [P, Q, S]
-Für die Aufnahme der Vergleichsmesswerte müssen die Eingangsspannung und  
-der Istwert des Topics .../values/V_RMS [IA_RMS, IB_RMS] möglichst ohne Zeitversatz abgelesen werden.  
-Hierfür kann z.B. das Messgerät beobachtet werden und zeitgleich mit dem Ablesen des Messwertes  
-der Reset-Button am WeMos betätigt und gehalten werden.  
-Dadurch werden keine weiteren Messwerte mehr an den MQTT-Broker gesendet   
-und der zugehörige IST-Wert kann bequem abgelesen werden.    
+Für die Aufnahme der Vergleichsmesswerte müssen die Eingangsspannungen und die Istwerte der Topics .../values/V_RMS und .../values/IA_RMS [V_RMS, IB_RMS] möglichst ohne Zeitversatz abgelesen werden. Hierfür kann z.B. das Messgerät beobachtet werden und zeitgleich mit dem Ablesen der Messwerte der Reset-Button am WeMos betätigt und gehalten werden. Dadurch werden keine weiteren Messwerte mehr an den MQTT-Broker gesendet und der zugehörige IST-Wert kann bequem abgelesen werden.    
  
 Im Excel-Sheet können jetzt die Werte für:   
 
-1. **PGA_xx**  -  Der Wert für den PGA_xx des entsprechenden Kanals [V, IA, IB]
-2. **U RMS IST Ref.**  -  Der qualifiziert gemessene Wert der Eingangsspannung
-3. **U RMS IST ADE**  -  Der per MQTT ausgelesene RMS-Wert des entsprechenden Kanals [V, IA, IB] 
+1. **PGA_V**  -  Der Wert für den PGA_V der Spannung V
+2. **PGA_xx**  -  Der Wert für den PGA_xx des entsprechenden Strom-Kanals [IA, IB]
+3. **U RMS IST Ref.**  -  Der qualifiziert gemessene Wert der Eingangsspannung
+4. **Ix RMS IST Ref.**  -  Der qualifiziert gemessene Wert der Eingangsspannung für den entsprechenden Strom [IA, IB]
+5.  **cosPHI IST** - cosPHI der Last, vorzugsweise sollte eine rein ohmsche Last genutzt werden 
+6. **P/Q/S IST ADE**  -  Der per MQTT ausgelesene Leistungswert [P, Q, S] 
   
 eingetragen werden.  
 Im Excel-Sheet kann jetzt die Messwertabweichung sowie der einzustellende GAIN-Wert  
-des entsprechenden Kanals abgelesen werden.
+der entsprechenden Leistung abgelesen werden.
 
 ![](https://github.com/Pfannex/ADE7953_Breakoutboard/blob/master/Pics/Cal_Power.PNG)
 
