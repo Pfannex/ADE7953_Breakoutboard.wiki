@@ -35,7 +35,7 @@ Gemäß Datenblatt werden diese 100% in DEZ 9.032.007 Schritten aufgelöst,
 was einer Auflösung von über 23 Bit entspricht!   
    
    
-| Gain | Full-Scale | RMS Input | RMS-Register | Endbereich |
+| Gain | Full-Scale | RMS Input | RMS-Register | Skale-Level|
 | :--- | :--- | :--- | :--- | :--- |
 | 1 | +/-500mV | 353,55mV | 9.032.007 | 100% |
 | 2 | +/-250mV | 176,78mV | 9.032.007 | 100% |
