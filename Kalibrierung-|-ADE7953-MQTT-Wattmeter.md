@@ -6,17 +6,19 @@ Hierzu kann die Wechselspannungsquelle mit einem Spannungsteiler und einem Poti 
 
 Zur Vereinfachung der Berechnungen kann dieses [Excel-Sheet](https://github.com/Pfannex/ADE7953_Breakoutboard/raw/master/_Datasheet/calibration.xls) genutzt werden:
 
-1. [Kalibrierung der RMS-Werte](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/Kalibrierung-%7C-ADE7953-MQTT-Wattmeter/#kalibrierung-der-rms-werte)
+1. [Kalibrierung der Messeingänge (RMS-Werte)](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/Kalibrierung-%7C-ADE7953-MQTT-Wattmeter/#kalibrierung-der-rms-werte)
   - [Einstellen der Eingangsempfindlichkeit der Messeingänge [V, IA, IB]](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/Kalibrierung-%7C-ADE7953-MQTT-Wattmeter/#einstellen-der-eingangsempfindlichkeit-der-messeing%C3%A4nge-v-ia-ib)
   - [Vergleich der SOLL-/ und IST-Werte [V, IA, IB]](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/Kalibrierung-%7C-ADE7953-MQTT-Wattmeter/#vergleich-der-soll--und-ist-werte-v-ia-ib)
   - [Einstellung der GAIN-Werte](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/Kalibrierung-%7C-ADE7953-MQTT-Wattmeter#einstellung-der-gain-werte)
   - [Einstellung der Übersetzungsfaktoren für die Anzeigewerte (k-Faktor)](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/Kalibrierung-%7C-ADE7953-MQTT-Wattmeter#einstellung-der-%C3%9Cbersetzungsfaktoren-f%C3%BCr-die-anzeigewerte-k-faktor)
-2. [Kalibrierung der Leistungsmesswerte](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/Kalibrierung-%7C-ADE7953-MQTT-Wattmeter#kalibrierung-der-leistungsmesswerte)
+2. [Korrektur der Winkelfehler [IA, IB]]()
+  - [ToDo]()
+3. [Kalibrierung der Leistungsmesswerte](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/Kalibrierung-%7C-ADE7953-MQTT-Wattmeter#kalibrierung-der-leistungsmesswerte)
   - [Vergleich der SOLL-/ und IST-Werte [P, Q, S]]()
   - [Einstellung der GAIN-Werte]()
-  - [xxx]()
-  - [xxx]()
-3. [Kalibrierung der Energiemesswerte]()
+  - [ToDo]()
+  - [ToDo]()
+4. [Kalibrierung der Energiemesswerte]()
   - [Vergleich der SOLL-/ und IST-Werte [W, Wb]]()
   - [Einstellung der GAIN-Werte]()
 
