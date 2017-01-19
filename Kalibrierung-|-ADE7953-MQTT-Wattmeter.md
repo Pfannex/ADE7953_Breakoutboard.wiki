@@ -16,21 +16,15 @@ Zur Vereinfachung der Berechnungen kann dieses [Excel-Sheet](https://github.com/
 3. [Kalibrierung der Leistungsmesswerte](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/Kalibrierung-%7C-ADE7953-MQTT-Wattmeter#kalibrierung-der-leistungsmesswerte)
   - [Vergleich der SOLL-/ und IST-Werte [P, Q, S]](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/Kalibrierung-%7C-ADE7953-MQTT-Wattmeter#vergleich-der-soll--und-ist-werte-p-q-s)
   - [Einstellung der GAIN-Werte](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/Kalibrierung-%7C-ADE7953-MQTT-Wattmeter#einstellung-der-gain-werte-1)
-  - [ToDo]()
-  - [ToDo]()
 4. [Kalibrierung der Energiemesswerte]()
   - [Vergleich der SOLL-/ und IST-Werte [W, Wb]]()
   - [Einstellung der GAIN-Werte]()
 
-
-
 ***   
 # **_Kalibrierung der RMS-Werte_**
-Die Kalibrierung der der RMS-Messwerte hat keinen Einfluss auf die Kalibrierung der Leistungsmesswerte.
-   
+Die Kalibrierung der der RMS-Messwerte hat keinen Einfluss auf die Kalibrierung der Leistungsmesswerte.  
    
 ***  
-   
    
 ## Einstellen der Eingangsempfindlichkeit der Messeingänge [V, IA, IB]
 Die Eingangsempfindlichkeit der 3 Messeingänge [V, IA, IB] wird über die PGA_x Register eingestellt.   
