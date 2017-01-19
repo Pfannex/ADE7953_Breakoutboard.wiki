@@ -7,8 +7,11 @@ Hierzu kann die Wechselspannungsquelle mit einem Spannungsteiler und einem Poti 
 Zur Vereinfachung der Berechnungen kann dieses [Excel-Sheet](https://github.com/Pfannex/ADE7953_Breakoutboard/raw/master/_Datasheet/calibration.xls) genutzt werden:
 
 1. [Kalibrierung der RMS-Werte](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/Kalibrierung-%7C-ADE7953-MQTT-Wattmeter/_edit#kalibrierung-der-rms-werte)
-  - xxx
-  - xx
+  - [Einstellen der Eingangsempfindlichkeit der Messeingänge [V, IA, IB]](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/Kalibrierung-%7C-ADE7953-MQTT-Wattmeter/_edit#einstellen-der-eingangsempfindlichkeit-der-messeing%C3%A4nge-v-ia-ib)
+  - [Vergleich der SOLL-/ und IST-Werte [V, IA, IB]](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/Kalibrierung-%7C-ADE7953-MQTT-Wattmeter/_edit#vergleich-der-soll--und-ist-werte-v-ia-ib)
+  - [Einstellung der GAIN-Werte](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/Kalibrierung-%7C-ADE7953-MQTT-Wattmeter#einstellung-des-gain-wertes)
+  - [Einstellung der Übersetzungsfaktoren für die Anzeigewerte (k-Faktor)](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/Kalibrierung-%7C-ADE7953-MQTT-Wattmeter#einstellung-der-%C3%9Cbersetzungsfaktoren-f%C3%BCr-die-anzeigewerte-k-faktor)
+2. [Kalibrierung der Leistungsmesswerte](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/Kalibrierung-%7C-ADE7953-MQTT-Wattmeter#kalibrierung-der-leistungsmesswerte)
 
 
 ***   
@@ -70,7 +73,7 @@ des entsprechenden Kanals abgelesen werden.
 ![](https://github.com/Pfannex/ADE7953_Breakoutboard/blob/master/Pics/Cal_RMS.PNG)
 
 ***
-## Einstellung des GAIN-Wertes
+## Einstellung der GAIN-Werte
 ***
 ## Einstellung der Übersetzungsfaktoren für die Anzeigewerte (k-Faktor)
 
