@@ -58,7 +58,10 @@ der Istwert des Topics .../values/V_RMS [IA_RMS, IB_RMS] möglichst ohne Zeitver
 Hierfür kann z.B. das Messgerät beobachtet werden und zeitgleich mit dem Ablesen des Messwertes  
 der Reset-Button am WeMos betätigt und gehalten werden.  
 Dadurch werden keine weiteren Messwerte mehr an den MQTT-Broker gesendet   
-und der zugehörige IST-Wert kann bequem abgelesen werden.  
+und der zugehörige IST-Wert kann bequem abgelesen werden.    
+   
+©  
+
 
 Im Excel-Sheet können jetzt die Werte für:   
 
