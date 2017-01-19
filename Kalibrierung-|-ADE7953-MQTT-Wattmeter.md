@@ -63,7 +63,8 @@ Im Excel-Sheet können jetzt die Werte für:
 2. **U RMS IST Ref.**  -  Der qualifiziert gemessene Wert der Eingangsspannung
 3. **U RMS IST ADE**  -  Der per MQTT ausgelesene RMS-Wert des entsprechenden Kanals [V, IA, IB] 
   
-eingetragen werden.  
+eingetragen werden.   
+
 Im Excel-Sheet kann jetzt die Messwertabweichung sowie der einzustellende GAIN-Wert des entsprechenden Kanals abgelesen werden.  
 
 ![](https://github.com/Pfannex/ADE7953_Breakoutboard/blob/master/Pics/Cal_RMS.PNG)
@@ -119,7 +120,8 @@ Im Excel-Sheet können jetzt die Werte für:
 5.  **cosPHI IST** - cosPHI der Last, vorzugsweise sollte eine rein ohmsche Last genutzt werden 
 6. **P/Q/S IST ADE**  -  Der per MQTT ausgelesene Leistungswert [P, Q, S] 
   
-eingetragen werden.  
+eingetragen werden.   
+
 Im Excel-Sheet kann jetzt die Messwertabweichung sowie der einzustellende GAIN-Wert  
 der entsprechenden Leistung abgelesen werden.
 
