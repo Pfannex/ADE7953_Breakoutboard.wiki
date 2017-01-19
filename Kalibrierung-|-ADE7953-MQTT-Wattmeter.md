@@ -6,15 +6,20 @@ Hierzu kann die Wechselspannungsquelle mit einem Spannungsteiler und einem Poti 
 
 Zur Vereinfachung der Berechnungen kann dieses [Excel-Sheet](https://github.com/Pfannex/ADE7953_Breakoutboard/raw/master/_Datasheet/calibration.xls) genutzt werden:
 
+1. [Kalibrierung der RMS-Werte](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/Kalibrierung-%7C-ADE7953-MQTT-Wattmeter/_edit#kalibrierung-der-rms-werte)
+  - xxx
+  - xx
+
+
 ***   
-### _Kalibrierung der RMS-Werte_
+# **_Kalibrierung der RMS-Werte_**
 Die Kalibrierung der der RMS-Messwerte hat keinen Einfluss auf die Kalibrierung der Leistungsmesswerte.
    
    
 ***  
    
    
-# Einstellen der Eingangsempfindlichkeit der Messeingänge [V, IA, IB]
+## Einstellen der Eingangsempfindlichkeit der Messeingänge [V, IA, IB]
 Die Eingangsempfindlichkeit der 3 Messeingänge [V, IA, IB] wird über die PGA_x Register eingestellt.   
  
 ![](https://github.com/Pfannex/ADE7953_Breakoutboard/blob/master/Pics/PGA.PNG)   
@@ -44,20 +49,33 @@ Dafür kann der IA-Input als einziger mit einer Eingangsempfindlichkeit von peak
 
 ***
 
-# Vergleich der SOLL-/ und IST-Werte [V, IA, IB]
+## Vergleich der SOLL-/ und IST-Werte [V, IA, IB]
 Für die Aufnahme der Vergleichsmesswerte müssen die Eingangsspannung und  
 der Istwert des Topics .../values/V_RMS [IA_RMS, IB_RMS] möglichst ohne Zeitversatz abgelesen werden.  
 Hierfür kann z.B. das Messgerät beobachtet werden und zeitgleich mit dem Ablesen des Messwertes  
 der Reset-Button am WeMos betätigt und gehalten werden.  
 Dadurch werden keine weiteren Messwerte mehr an den MQTT-Broker gesendet   
 und der zugehörige IST-Wert kann bequem abgelesen werden.  
+
+Im Excel-Sheet können jetzt die Werte für:   
+
+1. **PGA_xx**  -  Der Wert für den PGA_xx des entsprechenden Kanals [V, IA, IB]
+2. **U RMS IST Ref.**  -  Der qualifiziert gemessene Wert der Eingangsspannung
+3. **U RMS IST ADE**  -  Der per MQTT ausgelesene RMS-Wert des entsprechenden Kanals [V, IA, IB] 
   
-
- 
-
-
+eingetragen werden.  
+Im Excel-Sheet kann jetzt die Messwertabweichung sowie der einzustellende GAIN-Wert  
+des entsprechenden Kanals abgelesen werden.
 
 ![](https://github.com/Pfannex/ADE7953_Breakoutboard/blob/master/Pics/Cal_RMS.PNG)
+
+***
+## Einstellung des GAIN-Wertes
+***
+## Einstellung der Übersetzungsfaktoren für die Anzeigewerte (k-Faktor)
+
+***
+# **_Kalibrierung der Leistungsmesswerte_**
 
 
 
