@@ -14,17 +14,19 @@ Die Kalibrierung der der RMS-Messwerte hat keinen Einfluss auf die Kalibrierung 
 ***  
    
    
-### Einstellen der Eingangsempfindlichkeit der Messeingänge [V, IA, IB]
-Die Eingangsempfindlichkeit der 3 Messeingänge [V, IA, IB] wird über die PGA_x Register eingestellt.
-
-![](https://github.com/Pfannex/ADE7953_Breakoutboard/blob/master/Pics/PGA.PNG)
+# Einstellen der Eingangsempfindlichkeit der Messeingänge [V, IA, IB]
+Die Eingangsempfindlichkeit der 3 Messeingänge [V, IA, IB] wird über die PGA_x Register eingestellt.   
+ 
+![](https://github.com/Pfannex/ADE7953_Breakoutboard/blob/master/Pics/PGA.PNG)   
 
 Die angegebene Eingansempfindlichkeiten sind "Full-Scale Differential" Werte.  
 So hat z.B. der Gain-Mode 2 einen Spitzenwert von +/-250mV.  
-Eine sinusförmige Wechselspannung mit einem RMS-Wert von 250mV / sqrt(2) (176,78mV)  
-entspricht somit Full-Skale, also 100% der möglichen Eingangsempfindlichkeit.
-Gemäß Datenblatt werden diese 100% in DEZ 9.032.007 Bits aufgelöst!
-
+Eine sinusförmige Wechselspannung mit einem RMS-Wert von 250mV / sqrt(2) = 176,78mV  
+entspricht somit Full-Skale, also 100% der möglichen Eingangsempfindlichkeit.  
+Gemäß Datenblatt werden diese 100% in DEZ 9.032.007 Schritten aufgelöst,  
+was einer Auflösung von über 23 Bit entspricht!   
+   
+   
 | Gain | Full-Scale | RMS Input | RMS-Register | Endbereich |
 | :--- | :--- | :--- | :--- | :--- |
 | 1 | +/-500mV | 353,55mV | 9.032.007 | 100% |
@@ -35,23 +37,21 @@ Gemäß Datenblatt werden diese 100% in DEZ 9.032.007 Bits aufgelöst!
 | 22 | +/-22,7mV | 16,05mV | 9.032.007 | 100% |
 
 Der IA-Input kann zwar mit einem Gain von 1 genutzt werden,  
-darf aber maximal mit einem Peak von 250mV beaufschlagt werden.
+darf aber maximal mit einem Peak von 250mV beaufschlagt werden.  
 Dafür kann der IA-Input als einziger mit einer Eingangsempfindlichkeit von peak 22,7mV genutzt werden.
 
-**Momentan würde och wahrscheinlich ein Gain von 2 (+/-250mV) für sinnvoll erachten.**
-   
-   
+**Momentan würde ich wahrscheinlich ein Gain von 2 (+/-250mV) für sinnvoll erachten.**
 
 ***
-   
-   
 
-### Vergleich der SOLL-/ und IST-Werte [V, IA, IB]
+# Vergleich der SOLL-/ und IST-Werte [V, IA, IB]
 Für die Aufnahme der Vergleichsmesswerte müssen die Eingangsspannung und  
-der Istwert des Topics .../values/V_RMS [IA_RMS, IB_RMS] möglichst ohne Zeitversatz abgelesen werden.
+der Istwert des Topics .../values/V_RMS [IA_RMS, IB_RMS] möglichst ohne Zeitversatz abgelesen werden.  
 Hierfür kann z.B. das Messgerät beobachtet werden und zeitgleich mit dem Ablesen des Messwertes  
-Der Reset-Button am WeMos betätigt und gehalten werden. Dadurch werden keine weiteren Messwerte mehr  
-"gepublised" und der zugehörige IST-Wert kann bequem abgelesen werden.  
+der Reset-Button am WeMos betätigt und gehalten werden.  
+Dadurch werden keine weiteren Messwerte mehr an den MQTT-Broker gesendet   
+und der zugehörige IST-Wert kann bequem abgelesen werden.  
+  
 
  
 
