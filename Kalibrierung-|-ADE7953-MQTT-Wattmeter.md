@@ -87,6 +87,26 @@ des entsprechenden Kanals abgelesen werden.
 
 ***
 ## Einstellung der GAIN-Werte
+Der im vorherigen Schritt ermittelte Gainwert ist in das entsprechende Register zu schreiben.  
+
+|Input|Register|
+| :--- | :--- |
+|V|AVGAIN|
+|IA|AIGAIN|
+|IB|BIGAIN|
+
+Mit dem Gain-Register kann der Messwert um +/-50% korrigiert werden.  
+
+|Korrektur|RegisterValue|
+| :--- | :--- |
+|+50%|0x600000|
+|0%|0x400000 (default)|
+|-50%|0x200000|
+
+
+ 
+
+
 ***
 ## Einstellung der Übersetzungsfaktoren für die Anzeigewerte (k-Faktor)
 
