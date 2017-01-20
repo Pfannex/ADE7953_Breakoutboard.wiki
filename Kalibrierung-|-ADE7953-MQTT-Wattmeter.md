@@ -14,7 +14,7 @@ Zur Vereinfachung der Berechnungen kann dieses [Excel-Sheet](https://github.com/
 2. [Korrektur der Winkelfehler [IA, IB]]()
   - [ToDo]()
 3. [Kalibrierung der Leistungsmesswerte](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/Kalibrierung-%7C-ADE7953-MQTT-Wattmeter#kalibrierung-der-leistungsmesswerte)
-  - [Abhängikeit der Leistungsmesswerte von der Eingangsempfindlichkeit]()
+  - [Abhängikeit der Leistungsmesswerte von der Eingangsempfindlichkeit](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/Kalibrierung-%7C-ADE7953-MQTT-Wattmeter#abh%C3%A4ngikeit-der-leistungsmesswerte-von-der-eingangsempfindlichkeit)
   - [Vergleich der SOLL-/ und IST-Werte [P, Q, S]](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/Kalibrierung-%7C-ADE7953-MQTT-Wattmeter#vergleich-der-soll--und-ist-werte-p-q-s)
   - [Einstellung der GAIN-Werte](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/Kalibrierung-%7C-ADE7953-MQTT-Wattmeter#einstellung-der-gain-werte-1)
 4. [Kalibrierung der Energiemesswerte]()
@@ -104,7 +104,18 @@ Gemessen werden soll die Netzspannung in Höhe von 230VAC. Zum Einsatz kommt ein
 ***
 
 ## Abhängikeit der Leistungsmesswerte von der Eingangsempfindlichkeit
-xxx
+Die Leistungsmesswerte werden aus dem Messwert der Spannung [V] und dem Messwert des Stromes [IA/B] berechnet. Das Register für die Leistungsmesswerte erreicht 100% (DEZ 4.862.401) wenn sowohl der Spannungs als auch der Stromeingang einen Eingangslevel von 100% haben.  
+
+Beispiel:
+Der Spannungseingang und der Stromeingang haben eine eingestellte Eingangsempfindlichkeit von +/-250mV = 100% bei 176,78mV RMS. Daraus ergibt sich eine sekundäre Scheinleistung von 176,78 V x 176,78 (A) = 0,03125 W = 100% = 4.862.401.
+
+Bei anderen Kombinationen ändert sich der Leistungsmessbereich entsprechen.
+
+|V Full-Scale|V RMS-Input|I Full-Scale|I RMS Full-Scale|P-Register|Skale-Level|
+|:---|:---|:---|:---|:---|:---|
+|+/-500mV|353,55mV|+/-250mV|176,78mV|0,0625|100%|
+
+ 
 
 ***
 
