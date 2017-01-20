@@ -114,8 +114,8 @@ Bei anderen Kombinationen ändert sich der Leistungsmessbereich entsprechen.
 |V Full-Scale|V RMS-Input|I Full-Scale|I RMS Full-Scale|P MAX|P Register|Skale Level|
 |:---|:---|:---|:---|:---|:---|:---|
 |+/-500mV|353,55mV|+/-250mV|176,78mV|0,0625|4.862.401|100%|
-
- 
+|+/-500mV|353,55mV|+/-500mV|353,55mV|0,1250|4.862.401|100%|
+|+/-250mV|176,78mV|+/-31,25mV|22,1mV|0,0039|4.862.401|100%|
 
 ***
 
