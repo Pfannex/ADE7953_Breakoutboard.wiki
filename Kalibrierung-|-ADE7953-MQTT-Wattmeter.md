@@ -14,6 +14,7 @@ Zur Vereinfachung der Berechnungen kann dieses [Excel-Sheet](https://github.com/
 2. [Korrektur der Winkelfehler [IA, IB]]()
   - [ToDo]()
 3. [Kalibrierung der Leistungsmesswerte](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/Kalibrierung-%7C-ADE7953-MQTT-Wattmeter#kalibrierung-der-leistungsmesswerte)
+  - [Abhängikeit der Leistungsmesswerte von der Eingangsempfindlichkeit]()
   - [Vergleich der SOLL-/ und IST-Werte [P, Q, S]](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/Kalibrierung-%7C-ADE7953-MQTT-Wattmeter#vergleich-der-soll--und-ist-werte-p-q-s)
   - [Einstellung der GAIN-Werte](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/Kalibrierung-%7C-ADE7953-MQTT-Wattmeter#einstellung-der-gain-werte-1)
 4. [Kalibrierung der Energiemesswerte]()
@@ -100,6 +101,11 @@ Gemessen werden soll die Netzspannung in Höhe von 230VAC. Zum Einsatz kommt ein
 
 ***
 # **_Kalibrierung der Leistungsmesswerte_**
+***
+
+## Abhängikeit der Leistungsmesswerte von der Eingangsempfindlichkeit
+xxx
+
 ***
 
 ## Vergleich der SOLL-/ und IST-Werte [P, Q, S]
