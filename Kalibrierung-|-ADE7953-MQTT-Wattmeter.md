@@ -20,7 +20,7 @@ Zur Vereinfachung der Berechnungen kann dieses [Excel-Sheet](https://github.com/
   - [Abhängigkeit der Leistungsmesswerte von den k-Faktoren [k_V, k_IA, k_IB]]()
 4. [Kalibrierung der Energiemesswerte]()
   - [Vergleich der SOLL-/ und IST-Werte [W, Wb]]()
-  - [Einstellung der GAIN-Werte]()
+  - [Einstellung der GAIN-Werte](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/Kalibrierung-%7C-ADE7953-MQTT-Wattmeter#abh%C3%A4ngigkeit-der-leistungsmesswerte-von-den-k-faktoren-k_v-k_ia-k_ib)
 
 ***   
 # **_Kalibrierung der RMS-Werte_**
