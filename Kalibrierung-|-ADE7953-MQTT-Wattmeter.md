@@ -111,7 +111,7 @@ Der Spannungseingang und der Stromeingang haben eine eingestellte Eingangsempfin
 
 Bei anderen Kombinationen ändert sich der Leistungsmessbereich entsprechen.
 
-|V Full-Scale|V RMS-Input|I Full-Scale|I RMS Full-Scale|P-MAX|P-Register|Skale-Level|
+|V Full-Scale|V RMS-Input|I Full-Scale|I RMS Full-Scale|P MAX|P Register|Skale Level|
 |:---|:---|:---|:---|:---|:---|:---|
 |+/-500mV|353,55mV|+/-250mV|176,78mV|0,0625|4.862.401|100%|
 
