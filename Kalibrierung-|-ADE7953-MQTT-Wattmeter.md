@@ -17,6 +17,7 @@ Zur Vereinfachung der Berechnungen kann dieses [Excel-Sheet](https://github.com/
   - [Abhängikeit der Leistungsmesswerte von der Eingangsempfindlichkeit](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/Kalibrierung-%7C-ADE7953-MQTT-Wattmeter#abh%C3%A4ngikeit-der-leistungsmesswerte-von-der-eingangsempfindlichkeit)
   - [Vergleich der SOLL-/ und IST-Werte [P, Q, S]](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/Kalibrierung-%7C-ADE7953-MQTT-Wattmeter#vergleich-der-soll--und-ist-werte-p-q-s)
   - [Einstellung der GAIN-Werte](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/Kalibrierung-%7C-ADE7953-MQTT-Wattmeter#einstellung-der-gain-werte-1)
+  - [Abhängigkeit der Leistungsmesswerte von den k-Faktoren [k_V, k_IA, k_IB]]()
 4. [Kalibrierung der Energiemesswerte]()
   - [Vergleich der SOLL-/ und IST-Werte [W, Wb]]()
   - [Einstellung der GAIN-Werte]()
@@ -163,3 +164,5 @@ Die Power-Values sind jetzt hinreichend kalibriert.
 Um die Genauigkeit bei kleinen Messwerten zu erreichen, kann zusätzlich noch ein Offsetabgleich durchgeführt werden.  
 [Power Offsetabgleich]()
 
+***
+## Abhängigkeit der Leistungsmesswerte von den k-Faktoren [k_V, k_IA, k_IB]
