@@ -103,11 +103,24 @@ Gemessen werden soll die Netzspannung in Höhe von 230VAC. Zum Einsatz kommt ein
 
 ***
 # **_Korrektur der Winkelfehler [IA, IB]_**
-Gerade bei der Nutzung von Stronwandlern (CT) für die Umsetzung der Primärstöme ind eine sekundäre Spannung ist die Korrektur von möglichen Winkelfehlern sinnvoll.
+Gerade bei der Nutzung von Stronwandlern (CT) für die Umsetzung der Primärstöme in eine sekundäre Spannung ist die Korrektur von möglichen Winkelfehlern sinnvoll.
   
 ***
 ## Vergleich der SOLL-/ und IST-Werte [ANGEL_A/B]
-Der Winkelfehler sollte mit rein ohmscher Last durchgeführt werden, da hier der SOLL-Winkel auf 0° festgelegt werden kann.
+Der Winkelfehler sollte mit rein ohmscher Last durchgeführt werden, da hier der SOLL-Winkel auf 0° festgelegt werden kann.  
+
+Für die Aufnahme der Vergleichsmesswerte muss die Periodendauer der Spannung (...values/PERIOD) und der Istwert des Winkels (.../values/ANGLE_x) möglichst ohne Zeitversatz abgelesen werden. Hierfür kann der Reset-Button am WeMos betätigt und gehalten werden. Dadurch werden keine weiteren Messwerte mehr an den MQTT-Broker gesendet und die zugehörigen Werte können bequem abgelesen werden.    
+
+Im Excel-Sheet können jetzt die Werte für:   
+
+1. **t Periode**  -  Der Wert für die Periodendauer des Spannungskanals
+2. **ANGLE_x IST**  -  Der Wert für den Winkel des Stromes
+  
+eingetragen werden.   
+
+Im Excel-Sheet kann jetzt der Korrekturwert des Kanals abgelesen werden.  
+
+![](https://github.com/Pfannex/ADE7953_Breakoutboard/blob/master/Pics/Cal_Angle.PNG)   
 
 ***
 ## Einstellung der Korrektur-Werte
