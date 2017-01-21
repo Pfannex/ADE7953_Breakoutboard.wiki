@@ -152,7 +152,7 @@ Im "10-bit sign magnitude format" entspricht das Bit-10 dem Vorzeichen (positiv=
 Die Leistungsmesswerte werden aus dem Messwert der Spannung [V] und dem Messwert des Stromes [IA/B] berechnet. Das Register für die Leistungsmesswerte erreicht 100% (DEZ 4.862.401) wenn sowohl der Spannungs als auch der Stromeingang einen Eingangslevel von 100% haben.  
 
 Beispiel:
-Der Spannungseingang und der Stromeingang haben eine eingestellte Eingangsempfindlichkeit von +/-250mV = 100% bei 176,78mV RMS. Daraus ergibt sich eine sekundäre Scheinleistung von 176,78 V x 176,78 (A) = 0,03125 W = 100% = 4.862.401.
+Der Spannungseingang und der Stromeingang haben eine eingestellte Eingangsempfindlichkeit von +/-250mV = 100% bei 176,78mV RMS. Daraus ergibt sich eine sekundäre Wirkleistung (bei cosPHI=1) von 176,78 V x 176,78 (A) = 0,03125 W = 100% = 4.862.401.
 
 Bei anderen Kombinationen ändert sich der Leistungsmessbereich entsprechen.
 
