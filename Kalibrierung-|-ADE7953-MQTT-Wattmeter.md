@@ -100,6 +100,14 @@ Der ADE7953 ist jetzt auf die Anzeige der sekundären Messwerte kalibriert. Um d
 Beispiel:  
 Gemessen werden soll die Netzspannung in Höhe von 230VAC. Zum Einsatz kommt ein Spannungsteiler im Verhältnis 1500:1. Damit wird die angeschlossene primäre Netztspannung von 230VAC auf einen Sekundärwert von 230VAC / 1500 = 0,1533V umgesetzt. Demnach muss der sekundäre Messwert des ADE7953 mit dem k-Faktor 1500 multipliziert werden um die Anzeige des Primärwertes zu erreichen.
 
+# **_Korrektur der Winkelfehler [IA, IB]_**
+Gerade bei der Nutzung von Stronwandlern (CT) für die Umsetzung der Primärstöme ind eine sekundäre Spannung ist die Korrektur von möglichen Winkelfehlern sinnvoll.
+  
+***
+## Vergleich der SOLL-/ und IST-Werte [ANGEL_A/B]
+Der Winkelfehler sollte mit rein ohmscher Last durchgeführt werden, da hier der SOLL-Winkel auf 0° festgelegt werden kann.
+
+
 ***
 # **_Kalibrierung der Leistungsmesswerte_**
 ***
