@@ -124,7 +124,21 @@ Im Excel-Sheet kann jetzt der Korrekturwert des Kanals abgelesen werden.
 
 ***
 ## Einstellung der Korrektur-Werte
-xxx
+Der im vorherigen Schritt ermittelte Korrekturwert ist in das entsprechende Register zu schreiben.  
+
+|Input|Register|
+| :--- | :--- |
+|IA|PHCALA|
+|IA|PHCALB|
+
+Mit dem Korrekturwert kann der gemessene Winkel um 427,81µs korrigiert werden.  
+Hierzu muss die gemessene Winkelabweichung in Grad in den Zeitversatz zwischen dem Nulldurchgang der Spannung und dem des entsprechenden Stromes. Hierzu ist die aktuelle Periodendauer der Spannung zu berücksichtigen.  
+
+Beispiel:  
+Die gemessene Periodendauer beträgt 20,07ms und der Angezeigte Winkel beträgt 0,64°. Demnach entsprechen 0,64° bei einer Periodendauer von 20,07° einem Zeitversatz von 20,02ms / 360° * 0,64° = 0,03568ms = 35,68µs.  
+Die Korrektur kann in maximal 383 Schritten mit je 1,117µs vorgenommen werden. Daraus erbit sich eine Korrektur von 35,68µs / 1,117µs = 32. Das Vorzeichen ergibt sich durch die zu korrigierende Richtung. In diesem Fall muss der gemessene Winkelwert um DEC 32 nach unten, also negativ korrigiert werden, was einem Korrekturwert von -32 entspricht.  
+Zu beachten ist jedoch, das der Registerwert im "10-bit sign magnitude format" geschrieben werden muss.
+Im "10-bit sign magnitude format" entspricht das Bit-10 dem Vorzeichen (positiv=0, negativ=1). Somit müssen bei negativen Zahlenwerten zu dem Dezimalwert (DEC) 512 (Wertigkeit Bit 10) hinzu addiert werden. In diesem Beispiel 32 + 512 = 544.
 
 ***
 # **_Kalibrierung der Leistungsmesswerte_**
