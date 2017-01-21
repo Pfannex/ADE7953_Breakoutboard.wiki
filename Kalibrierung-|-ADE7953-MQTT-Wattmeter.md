@@ -12,7 +12,7 @@ Zur Vereinfachung der Berechnungen kann dieses [Excel-Sheet](https://github.com/
   - [Einstellung der GAIN-Werte](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/Kalibrierung-%7C-ADE7953-MQTT-Wattmeter#einstellung-der-gain-werte)
   - [Einstellung der Übersetzungsfaktoren für die Anzeigewerte (k-Faktor)](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/Kalibrierung-%7C-ADE7953-MQTT-Wattmeter#einstellung-der-%C3%9Cbersetzungsfaktoren-f%C3%BCr-die-anzeigewerte-k-faktor)
 2. [Korrektur der Winkelfehler [IA, IB]](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/Kalibrierung-%7C-ADE7953-MQTT-Wattmeter#korrektur-der-winkelfehler-ia-ib)
-  - [Vergleich der SOLL-/ und IST-Werte [ANGEL_A/B]]()
+  - [Vergleich der SOLL-/ und IST-Werte [ANGEL_A/B]](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/Kalibrierung-%7C-ADE7953-MQTT-Wattmeter#vergleich-der-soll--und-ist-werte-angel_ab)
   - [Einstellung der Korrektur-Werte]()
 3. [Kalibrierung der Leistungsmesswerte](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/Kalibrierung-%7C-ADE7953-MQTT-Wattmeter#kalibrierung-der-leistungsmesswerte)
   - [Abhängikeit der Leistungsmesswerte von der Eingangsempfindlichkeit](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/Kalibrierung-%7C-ADE7953-MQTT-Wattmeter#abh%C3%A4ngikeit-der-leistungsmesswerte-von-der-eingangsempfindlichkeit)
