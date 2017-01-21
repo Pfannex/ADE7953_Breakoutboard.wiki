@@ -129,7 +129,7 @@ Der im vorherigen Schritt ermittelte Korrekturwert ist in das entsprechende Regi
 |Input|Register|
 | :--- | :--- |
 |IA|PHCALA|
-|IA|PHCALB|
+|IB|PHCALB|
 
 Mit dem Korrekturwert kann der gemessene Winkel um 427,81µs korrigiert werden.  
 Hierzu muss die gemessene Winkelabweichung in Grad in den Zeitversatz zwischen dem Nulldurchgang der Spannung und dem des entsprechenden Stromes. Hierzu ist die aktuelle Periodendauer der Spannung zu berücksichtigen.  
