@@ -11,8 +11,9 @@ Zur Vereinfachung der Berechnungen kann dieses [Excel-Sheet](https://github.com/
   - [Vergleich der SOLL-/ und IST-Werte [V, IA, IB]](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/Kalibrierung-%7C-ADE7953-MQTT-Wattmeter/#vergleich-der-soll--und-ist-werte-v-ia-ib)
   - [Einstellung der GAIN-Werte](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/Kalibrierung-%7C-ADE7953-MQTT-Wattmeter#einstellung-der-gain-werte)
   - [Einstellung der Übersetzungsfaktoren für die Anzeigewerte (k-Faktor)](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/Kalibrierung-%7C-ADE7953-MQTT-Wattmeter#einstellung-der-%C3%9Cbersetzungsfaktoren-f%C3%BCr-die-anzeigewerte-k-faktor)
-2. [Korrektur der Winkelfehler [IA, IB]]()
-  - [ToDo]()
+2. [Korrektur der Winkelfehler [IA, IB]](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/Kalibrierung-%7C-ADE7953-MQTT-Wattmeter#korrektur-der-winkelfehler-ia-ib)
+  - [Vergleich der SOLL-/ und IST-Werte [ANGEL_A/B]]()
+  - [Einstellung der Korrektur-Werte]()
 3. [Kalibrierung der Leistungsmesswerte](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/Kalibrierung-%7C-ADE7953-MQTT-Wattmeter#kalibrierung-der-leistungsmesswerte)
   - [Abhängikeit der Leistungsmesswerte von der Eingangsempfindlichkeit](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/Kalibrierung-%7C-ADE7953-MQTT-Wattmeter#abh%C3%A4ngikeit-der-leistungsmesswerte-von-der-eingangsempfindlichkeit)
   - [Vergleich der SOLL-/ und IST-Werte [P, Q, S]](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/Kalibrierung-%7C-ADE7953-MQTT-Wattmeter#vergleich-der-soll--und-ist-werte-p-q-s)
@@ -100,6 +101,7 @@ Der ADE7953 ist jetzt auf die Anzeige der sekundären Messwerte kalibriert. Um d
 Beispiel:  
 Gemessen werden soll die Netzspannung in Höhe von 230VAC. Zum Einsatz kommt ein Spannungsteiler im Verhältnis 1500:1. Damit wird die angeschlossene primäre Netztspannung von 230VAC auf einen Sekundärwert von 230VAC / 1500 = 0,1533V umgesetzt. Demnach muss der sekundäre Messwert des ADE7953 mit dem k-Faktor 1500 multipliziert werden um die Anzeige des Primärwertes zu erreichen.
 
+***
 # **_Korrektur der Winkelfehler [IA, IB]_**
 Gerade bei der Nutzung von Stronwandlern (CT) für die Umsetzung der Primärstöme ind eine sekundäre Spannung ist die Korrektur von möglichen Winkelfehlern sinnvoll.
   
@@ -107,6 +109,9 @@ Gerade bei der Nutzung von Stronwandlern (CT) für die Umsetzung der Primärstö
 ## Vergleich der SOLL-/ und IST-Werte [ANGEL_A/B]
 Der Winkelfehler sollte mit rein ohmscher Last durchgeführt werden, da hier der SOLL-Winkel auf 0° festgelegt werden kann.
 
+***
+## Einstellung der Korrektur-Werte
+xxx
 
 ***
 # **_Kalibrierung der Leistungsmesswerte_**
