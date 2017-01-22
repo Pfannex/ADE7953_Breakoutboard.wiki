@@ -23,6 +23,8 @@ Zur Vereinfachung der Berechnungen kann dieses [Excel-Sheet](https://github.com/
   - [Vergleich der SOLL-/ und IST-Werte [W, Wb]]()
   - [Einstellung der GAIN-Werte]()
 
+**Am Ende der Kalibrierung bitte daran denken, die Registerwerte über das Topic [ADE7953/Control/saveConfig](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/MQTT-%7C-ADE7953-MQTT-Wattmeter#saveconfig) zu speichern, damit sie nach dem nächsten Reset wieder zur Verfügung stehen.**
+
 ***   
 # **_Kalibrierung der RMS-Werte_**
 Die Kalibrierung der der RMS-Messwerte hat keinen Einfluss auf die Kalibrierung der Leistungsmesswerte.  
