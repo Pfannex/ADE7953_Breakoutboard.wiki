@@ -236,7 +236,7 @@ eingetragen werden.
 Im Excel-Sheet kann jetzt die Messwertabweichung sowie der einzustellende GAIN-Wert  
 der entsprechenden Leistung abgelesen werden.
 
-![](https://github.com/Pfannex/ADE7953_Breakoutboard/blob/master/Pics/Cal_Energy.PNG)   
+![](https://github.com/Pfannex/ADE7953_Breakoutboard/blob/master/Pics/Cal_Energy.jpeg)   
 ***
 
 ## Einstellung der GAIN-Werte  
