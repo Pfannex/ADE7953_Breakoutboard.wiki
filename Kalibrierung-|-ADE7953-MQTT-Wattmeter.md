@@ -220,7 +220,9 @@ Die k-Faktoren für die Eingangsmesswerte sind in die Berechnung der Leistungsme
 ***
 
 ## Vergleich der SOLL-/ und IST-Werte [W, Wb, Ws]  
-Für die Aufnahme der Vergleichsmesswerte müssen die Eingangsspannungen und die Istwerte der Topics .../values/V_RMS und .../values/IA_RMS [V_RMS, IB_RMS] möglichst ohne Zeitversatz abgelesen werden. Hierfür kann z.B. das Messgerät beobachtet werden und zeitgleich mit dem Ablesen der Messwerte der Reset-Button am WeMos betätigt und gehalten werden. Dadurch werden keine weiteren Messwerte mehr an den MQTT-Broker gesendet und der zugehörige IST-Wert kann bequem abgelesen werden.    
+Für die Aufnahme der Vergleichsmesswerte **MUSS **die Eingestellte Leistung für die Zeit der Integrationszyklen Konstant gehalten werden. Vorzugsweise ist die Kalibrierung des Energiemesswertes bei einem Leistungswert von 100% der Nennleistung durchzuführen. Die Nennleistung errechnet sich aus 100% Spannung x 100% Strom.  
+ 
+müssen die Eingangsspannungen und die Istwerte der Topics .../values/V_RMS und .../values/IA_RMS [V_RMS, IB_RMS] möglichst ohne Zeitversatz abgelesen werden. Hierfür kann z.B. das Messgerät beobachtet werden und zeitgleich mit dem Ablesen der Messwerte der Reset-Button am WeMos betätigt und gehalten werden. Dadurch werden keine weiteren Messwerte mehr an den MQTT-Broker gesendet und der zugehörige IST-Wert kann bequem abgelesen werden.    
  
 Im Excel-Sheet können jetzt die Werte für:   
 
