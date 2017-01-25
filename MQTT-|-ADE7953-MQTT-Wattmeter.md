@@ -20,6 +20,7 @@ ESP8266_1032096
     * [/updateTime](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/MQTT-%7C-ADE7953-MQTT-Wattmeter#updatetime)
     * [/saveConfig](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/MQTT-%7C-ADE7953-MQTT-Wattmeter#saveconfig)
     * [/setDefault](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/MQTT-%7C-ADE7953-MQTT-Wattmeter#setdefault)
+    * [/resetEnergy]()
   * [/getValues](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/MQTT-%7C-ADE7953-MQTT-Wattmeter#getvalues)
     * /V_INST
     * /IA_INST
@@ -212,6 +213,21 @@ Nach einem Reboot werden die gespeicherten Registerwerte automatisch wieder in d
 ### ESP8266_1032096/ADE7953/Control/_setDefault_
 Alle Registerwerte werden wieder auf Standard gesetzt.
 Die Dafaultkonfiguration wird auch automatisch im Flash gespeichert.
+
+***
+
+### _resetEnergy_
+### ESP8266_1032096/ADE7953/Control/_resetEnergy_ energyRegister
+Das entsprechende Energie-Register wird auf 0 gesetzt.  
+
+| Topic | Payload | Inhalt |
+| :--- | :--- | :--- | 
+| ESP8266_1032096/ADE7953/Control/resetEnergy | WA | Wirk-Arbeit Kanal A |     
+| ESP8266_1032096/ADE7953/Control/resetEnergy | WbA | Blind-Arbeit Kanal A |     
+| ESP8266_1032096/ADE7953/Control/resetEnergy | WsA | Schein-Arbeit Kanal A |     
+| ESP8266_1032096/ADE7953/Control/resetEnergy | WB | Wirk-Arbeit Kanal B |     
+| ESP8266_1032096/ADE7953/Control/resetEnergy | WbB | Blind-Arbeit Kanal B |     
+| ESP8266_1032096/ADE7953/Control/resetEnergy | WsB | Schein-Arbeit Kanal B |     
 
 ***
 
