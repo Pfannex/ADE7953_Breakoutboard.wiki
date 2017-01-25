@@ -19,9 +19,7 @@ Zur Vereinfachung der Berechnungen kann dieses [Excel-Sheet](https://github.com/
   - [Vergleich der SOLL-/ und IST-Werte [P, Q, S]](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/Kalibrierung-%7C-ADE7953-MQTT-Wattmeter#vergleich-der-soll--und-ist-werte-p-q-s)
   - [Einstellung der GAIN-Werte](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/Kalibrierung-%7C-ADE7953-MQTT-Wattmeter#einstellung-der-gain-werte-1)
   - [Abhängigkeit der Leistungsmesswerte von den k-Faktoren [k_V, k_IA, k_IB]](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/Kalibrierung-%7C-ADE7953-MQTT-Wattmeter#abh%C3%A4ngigkeit-der-leistungsmesswerte-von-den-k-faktoren-k_v-k_ia-k_ib)
-4. [**Kalibrierung der Energiemesswerte**](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/Kalibrierung-%7C-ADE7953-MQTT-Wattmeter#kalibrierung-der-eneriemesswerte)
-  - [Vergleich der SOLL-/ und IST-Werte [W, Wb, Ws]](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/Kalibrierung-%7C-ADE7953-MQTT-Wattmeter#vergleich-der-soll--und-ist-werte-w-wb-ws)
-  - [Einstellung der GAIN-Werte](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/Kalibrierung-%7C-ADE7953-MQTT-Wattmeter#einstellung-der-gain-werte-2)
+4. [**Skalierung der Energiemesswerte [W, Wb, Ws]**](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/Kalibrierung-%7C-ADE7953-MQTT-Wattmeter#kalibrierung-der-eneriemesswerte)  
 
 **Am Ende der Kalibrierung bitte daran denken, die Registerwerte über das Topic [ADE7953/Control/saveConfig](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/MQTT-%7C-ADE7953-MQTT-Wattmeter#saveconfig) zu speichern, damit sie nach dem nächsten Reset wieder zur Verfügung stehen.**
 
@@ -219,7 +217,7 @@ Die k-Faktoren für die Eingangsmesswerte sind in die Berechnung der Leistungsme
 # **_Kalibrierung der Eneriemesswerte_**
 ***
 
-## Vergleich der SOLL-/ und IST-Werte [W, Wb, Ws]  
+## Skalierung der Energiemesswerte [W, Wb, Ws]  
 Für die Aufnahme der Vergleichsmesswerte **MUSS** die Eingestellte Leistung für die Zeit der Integrationszyklen konstant gehalten werden. Vorzugsweise ist die Kalibrierung des Energiemesswertes bei einem Leistungswert von 100% der Nennleistung durchzuführen. Die Nennleistung errechnet sich aus 100% Spannung * 100% Strom * cosPHI.  
 
 _PN = 100% = V_RMS * Ix_RMS * cosPHI = 0,17643 V * 0,17643 V * 1 = 31,25 mW_  
@@ -231,17 +229,11 @@ Im Excel-Sheet können jetzt die Werte für:
 1. **xWGAIN**  -  Der Gain-Wert für das entsprechende Leistungsregister
 2. **Leistung**  -  Leistungswert in % der Nennleistung
 3. **Integrationszyklus**  -  Messdauer   
-4. **AENERGYx**  -  Registerwert der entsprechenden Leistung
-  
+4. **AENERGYx**  -  Registerwert der entsprechenden Energie  
 eingetragen werden.   
 
 Im Excel-Sheet kann jetzt die Messwertabweichung sowie der einzustellende GAIN-Wert  
 der entsprechenden Arbeit abgelesen werden.
 
 ![](https://github.com/Pfannex/ADE7953_Breakoutboard/blob/master/Pics/Cal_Energy.jpeg)   
-***
-
-## Einstellung der GAIN-Werte  
-   
-***
- 
+*** 
