@@ -70,6 +70,7 @@ ESP8266_1032096
     * /V_INST
     * /IA_INST
     * /IB_INST
+    * /time
 
 ***
 ### _Reboot_
