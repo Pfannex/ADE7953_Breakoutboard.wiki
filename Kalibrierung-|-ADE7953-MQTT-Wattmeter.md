@@ -214,3 +214,16 @@ Um die Genauigkeit bei kleinen Messwerten zu erreichen, kann zusätzlich noch ei
 ## Abhängigkeit der Leistungsmesswerte von den k-Faktoren [k_V, k_IA, k_IB]
 Die k-Faktoren für die Eingangsmesswerte sind in die Berechnung der Leistungsmesswerte integriert. Sind k-Faktoren angegeben werden auch die Leistungsmesswerte in Primärwerten bereitgestellt.
 
+
+***
+# **_Kalibrierung der Eneriemesswerte_**
+***
+
+## Vergleich der SOLL-/ und IST-Werte [W, Wb, Ws]  
+   
+***
+
+## Einstellung der GAIN-Werte  
+   
+***
+ 
