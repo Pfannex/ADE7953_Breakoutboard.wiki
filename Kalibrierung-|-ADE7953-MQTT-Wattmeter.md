@@ -220,7 +220,23 @@ Die k-Faktoren für die Eingangsmesswerte sind in die Berechnung der Leistungsme
 ***
 
 ## Vergleich der SOLL-/ und IST-Werte [W, Wb, Ws]  
-   
+Für die Aufnahme der Vergleichsmesswerte müssen die Eingangsspannungen und die Istwerte der Topics .../values/V_RMS und .../values/IA_RMS [V_RMS, IB_RMS] möglichst ohne Zeitversatz abgelesen werden. Hierfür kann z.B. das Messgerät beobachtet werden und zeitgleich mit dem Ablesen der Messwerte der Reset-Button am WeMos betätigt und gehalten werden. Dadurch werden keine weiteren Messwerte mehr an den MQTT-Broker gesendet und der zugehörige IST-Wert kann bequem abgelesen werden.    
+ 
+Im Excel-Sheet können jetzt die Werte für:   
+
+1. **PGA_V**  -  Der Wert für den PGA_V der Spannung V
+2. **PGA_xx**  -  Der Wert für den PGA_xx des entsprechenden Strom-Kanals [IA, IB]
+3. **U RMS IST Ref.**  -  Der qualifiziert gemessene Wert der Eingangsspannung
+4. **Ix RMS IST Ref.**  -  Der qualifiziert gemessene Wert der Eingangsspannung für den entsprechenden Strom [IA, IB]
+5.  **cosPHI IST** - cosPHI der Last, vorzugsweise sollte eine rein ohmsche Last genutzt werden 
+6. **P/Q/S IST ADE**  -  Der per MQTT ausgelesene Leistungswert [P, Q, S] 
+  
+eingetragen werden.   
+
+Im Excel-Sheet kann jetzt die Messwertabweichung sowie der einzustellende GAIN-Wert  
+der entsprechenden Leistung abgelesen werden.
+
+![](https://github.com/Pfannex/ADE7953_Breakoutboard/blob/master/Pics/Cal_Energy.PNG)   
 ***
 
 ## Einstellung der GAIN-Werte  
