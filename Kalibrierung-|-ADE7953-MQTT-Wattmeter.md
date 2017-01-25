@@ -219,22 +219,12 @@ Die k-Faktoren für die Eingangsmesswerte sind in die Berechnung der Leistungsme
 ***
 
 ## Skalierung der Energiemesswerte [W, Wb, Ws]  
-Für die Aufnahme der Vergleichsmesswerte **MUSS** die Eingestellte Leistung für die Zeit der Integrationszyklen konstant gehalten werden. Vorzugsweise ist die Kalibrierung des Energiemesswertes bei einem Leistungswert von 100% der Nennleistung durchzuführen. Die Nennleistung errechnet sich aus 100% Spannung * 100% Strom * cosPHI.  
+Die Nennleistung errechnet sich aus 100% Spannung * 100% Strom * cosPHI.  
 
 _PN = 100% = V_RMS * Ix_RMS * cosPHI = 0,17643 V * 0,17643 V * 1 = 31,25 mW_  
+_t_roll-over = (4,4µs * 0x7FFFFF) / (AENERGYx / 0x400000)_
+_Wmax = PN * t_roll-over_
   
-Nach dem Anlegen der Nennleistung ist Energiezähler für den entsprechenden Arbeitswert über das entsprechende Topic zurückzusetzen [../resetEnergy W_A]. Nach Ablauf der Integrationszyklen z.B 30 Sekunden ist der entsprechende Registerwert abzulesen [W_A, Wb_A, Ws_A W_B, Wb_B, Ws_B].   
- 
-Im Excel-Sheet können jetzt die Werte für:   
-
-1. **xWGAIN**  -  Der Gain-Wert für das entsprechende Leistungsregister
-2. **Leistung**  -  Leistungswert in % der Nennleistung
-3. **Integrationszyklus**  -  Messdauer   
-4. **AENERGYx**  -  Registerwert der entsprechenden Energie  
-eingetragen werden.   
-
-Im Excel-Sheet kann jetzt die Messwertabweichung sowie der einzustellende GAIN-Wert  
-der entsprechenden Arbeit abgelesen werden.
 
 ![](https://github.com/Pfannex/ADE7953_Breakoutboard/blob/master/Pics/Cal_Energy.jpeg)   
 *** 
