@@ -222,8 +222,8 @@ Die k-Faktoren für die Eingangsmesswerte sind in die Berechnung der Leistungsme
 Die Nennleistung errechnet sich aus 100% Spannung * 100% Strom * cosPHI.  
 
 _PN = 100% = V_RMS * Ix_RMS * cosPHI = 0,17643 V * 0,17643 V * 1 = 31,25 mW_  
-_t_roll-over = (4,4µs * 0x7FFFFF) / (AENERGYx / 0x400000)_
-_Wmax = PN * t_roll-over_
+_t_roll-over = (4,4µs * 0x7FFFFF) / (AENERGYx / 0x400000)_  
+_Wmax = PN * t_roll-over_  
   
 
 ![](https://github.com/Pfannex/ADE7953_Breakoutboard/blob/master/Pics/Cal_Energy.jpeg)   
