@@ -61,6 +61,12 @@ ESP8266_1032096
     * /Q_Brel
     * /S_B
     * /S_Brel
+    * /W_A
+    * /Wb_A
+    * /Ws_A
+    * /W_B
+    * /Wb_B
+    * /Ws_B
     * /V_INST
     * /IA_INST
     * /IB_INST
