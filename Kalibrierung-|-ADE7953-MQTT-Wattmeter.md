@@ -19,7 +19,7 @@ Zur Vereinfachung der Berechnungen kann dieses [Excel-Sheet](https://github.com/
   - [Vergleich der SOLL-/ und IST-Werte [P, Q, S]](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/Kalibrierung-%7C-ADE7953-MQTT-Wattmeter#vergleich-der-soll--und-ist-werte-p-q-s)
   - [Einstellung der GAIN-Werte](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/Kalibrierung-%7C-ADE7953-MQTT-Wattmeter#einstellung-der-gain-werte-1)
   - [Abhängigkeit der Leistungsmesswerte von den k-Faktoren [k_V, k_IA, k_IB]](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/Kalibrierung-%7C-ADE7953-MQTT-Wattmeter#abh%C3%A4ngigkeit-der-leistungsmesswerte-von-den-k-faktoren-k_v-k_ia-k_ib)
-4. [**Energiemesswerte**]()
+4. [**Energiemesswerte**](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/Kalibrierung-%7C-ADE7953-MQTT-Wattmeter#energiemesswerte)
   - [Skalierung der Energiemesswerte [W, Wb, Ws]]() 
 
 **Am Ende der Kalibrierung bitte daran denken, die Registerwerte über das Topic [ADE7953/Control/saveConfig](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/MQTT-%7C-ADE7953-MQTT-Wattmeter#saveconfig) zu speichern, damit sie nach dem nächsten Reset wieder zur Verfügung stehen.**
