@@ -215,7 +215,7 @@ Die k-Faktoren für die Eingangsmesswerte sind in die Berechnung der Leistungsme
 
 
 ***
-# **_Eneriemesswerte_**
+# **_Energiemesswerte_**
 ***
 
 ## Skalierung der Energiemesswerte [W, Wb, Ws]  
