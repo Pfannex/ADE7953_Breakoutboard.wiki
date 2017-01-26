@@ -222,8 +222,8 @@ Die k-Faktoren für die Eingangsmesswerte sind in die Berechnung der Leistungsme
 
 ![](https://github.com/Pfannex/ADE7953_Breakoutboard/blob/master/Pics/Cal_Energy.jpeg)   
 
-_PN = 100% = V_RMS * Ix_RMS * cosPHI = 0,17643 V * 0,17643 V * 1 = 31,25 mW_  
-_t_roll-over = (4,83µs * 0x7FFFFF) / (AENERGYx / 0x400000)_  
+_PN = 100% = V_RMS * Ix_RMS * cosPHI = 0,17643 V * 0,17643 V(A) * 1 = 31,25 mW_  
+_t_roll-over = (4,83µs * 0x7FFFFF) / (xWGAIN / 0x400000)_  
 _Wmax = PN * t_roll-over_  
 _W_IST = AENERGYx / 0x7FFFFF * Wmax_
    
