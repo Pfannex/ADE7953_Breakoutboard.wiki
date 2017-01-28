@@ -73,6 +73,10 @@ ESP8266_1032096
     * /Time
 
 ***
+# Softregister
+
+
+***
 ### _Reboot_
 ### ESP8266_1032096/ESP8266/Control/_Reboot_
 Der ESP8266 führt einen Softreset durch.
