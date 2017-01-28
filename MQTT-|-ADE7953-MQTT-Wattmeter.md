@@ -74,6 +74,11 @@ ESP8266_1032096
 
 ***
 # Softregister
+Neben den Hardwareregistern des ADE7953 sind "Softwareregister" in der Firmware implementiert.
+Die Softwareregister können genau wie die Hardwareregister mit den Topics /read and /write ausgelesen bzw. beschrieben werden. Folgende Softregister stehen ab Adresse 0x500 zur Verfügung:
+
+- xx
+- xx
 
 
 ***
