@@ -2,9 +2,19 @@
 Neben den Hardwareregistern des ADE7953 sind "Softwareregister" in der Firmware implementiert.
 Die Softwareregister können genau wie die Hardwareregister mit den Topics /read and /write ausgelesen bzw. beschrieben werden. Folgende Softregister stehen ab Adresse 0x500 zur Verfügung:
 
-- xx
-- xx
-
+|Name|Adresse|Funktion|
+| :--- | :--- | :--- |
+|k_V | 0x500 | k-Faktor für die Kalibrierung des Spannungseingangs V|
+|k_IA | 0x501 | k-Faktor für die Kalibrierung des Stromeingangs IA|
+|k_IB | 0x502 | k-Faktor für die Kalibrierung des Stromeingangs IB|
+|WA | 0x503 | Skalierter Wert der **Wirk**arbeit A|
+|WbA | 0x504 | Skalierter Wert der **Blind**arbeit A|
+|WsA | 0x505 | Skalierter Wert der **Schein**arbeit A|
+|WB | 0x506 | Skalierter Wert der **Wirk**arbeit B|
+|WbB | 0x507 | Skalierter Wert der **Blind**arbeit B|
+|WsB | 0x508 | Skalierter Wert der **Schein**arbeit B|
+|updateTimeEnergy | 0x509 | Energiemessung interner Updatezyklus|
+|updateTimeMQTT | 0x50A | MQTT Updatezyklus|
 
 ***
 # MQTT
