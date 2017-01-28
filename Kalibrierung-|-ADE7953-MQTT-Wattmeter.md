@@ -100,7 +100,7 @@ Der ADE7953 ist jetzt auf die Anzeige der sekundären Messwerte kalibriert. Um d
 |IB|k_IB|
 
 Beispiel:  
-Gemessen werden soll die Netzspannung in Höhe von 230VAC. Zum Einsatz kommt ein Spannungsteiler im Verhältnis 1500:1. Damit wird die angeschlossene primäre Netztspannung von 230VAC auf einen Sekundärwert von 230VAC / 1500 = 0,1533V umgesetzt. Demnach muss der sekundäre Messwert des ADE7953 mit dem k-Faktor 1500 multipliziert werden um die Anzeige des Primärwertes zu erreichen.
+Gemessen werden soll die Netzspannung in Höhe von 230VAC. Zum Einsatz kommt ein Spannungsteiler im Verhältnis 1500:1. Damit wird die angeschlossene primäre Netztspannung von 230VAC auf einen Sekundärwert von 230VAC / 1500 = 0,1533V umgesetzt. Demnach muss der sekundäre Messwert des ADE7953 mit dem k-Faktor 1500 multipliziert werden um die Anzeige des Primärwertes zu erreichen. Zusätzlich ist der errechnete Wert für den **k-Faktor mit 100 zu multiplizieren**. In der Firmware wird der Einstellwert wieder durch 100 dividiert. So können die letzen beiden Stellen des k-Faktors zur Feinkalibrierung der Eingansgrößen genutzt werden. 
 
 ***
 # **_Korrektur der Winkelfehler [IA, IB]_**
