@@ -1,3 +1,12 @@
+# Softregister
+Neben den Hardwareregistern des ADE7953 sind "Softwareregister" in der Firmware implementiert.
+Die Softwareregister können genau wie die Hardwareregister mit den Topics /read and /write ausgelesen bzw. beschrieben werden. Folgende Softregister stehen ab Adresse 0x500 zur Verfügung:
+
+- xx
+- xx
+
+
+***
 # MQTT
 Die externe Konfiguration des ADE7953 erfolgt über einen MQTT-Broker. 
 Alle Topics beginnen mit dem über das Webinterface einstellbaren MQTT-Devicenamen.
@@ -71,15 +80,6 @@ ESP8266_1032096
     * /IA_INST
     * /IB_INST
     * /Time
-
-***
-# Softregister
-Neben den Hardwareregistern des ADE7953 sind "Softwareregister" in der Firmware implementiert.
-Die Softwareregister können genau wie die Hardwareregister mit den Topics /read and /write ausgelesen bzw. beschrieben werden. Folgende Softregister stehen ab Adresse 0x500 zur Verfügung:
-
-- xx
-- xx
-
 
 ***
 ### _Reboot_
