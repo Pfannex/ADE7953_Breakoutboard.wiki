@@ -6,8 +6,8 @@ Hierzu kann die Wechselspannungsquelle mit einem Spannungsteiler und einem Poti 
 
 Zur Vereinfachung der Berechnungen kann dieses [Excel-Sheet](https://github.com/Pfannex/ADE7953_Breakoutboard/raw/master/_Datasheet/calibration.xls) genutzt werden.
 
-**WICHTIG** Vor Beginn der Kalibrierung müssen alle xGAIN-Register auf Default-Werte (0x400000) gesetzt werden.
-Dies kann z.B. über das Topic ../Control/setDefault erfolgen. 
+**WICHTIG! Vor Beginn der Kalibrierung müssen alle xGAIN-Register auf Default-Werte (0x400000) gesetzt werden.
+Dies kann z.B. über das Topic [../Control/setDefault](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/MQTT-%7C-ADE7953-MQTT-Wattmeter#setdefault) erfolgen.** 
 
 1. [**Kalibrierung der Messeingänge (RMS-Werte)**](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/Kalibrierung-%7C-ADE7953-MQTT-Wattmeter/#kalibrierung-der-rms-werte)
   - [Einstellen der Eingangsempfindlichkeit der Messeingänge [V, IA, IB]](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/Kalibrierung-%7C-ADE7953-MQTT-Wattmeter/#einstellen-der-eingangsempfindlichkeit-der-messeing%C3%A4nge-v-ia-ib)
