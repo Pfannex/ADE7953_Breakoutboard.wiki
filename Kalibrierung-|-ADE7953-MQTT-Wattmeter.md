@@ -4,7 +4,10 @@ Für die Kalibrierung des ADE7953 wir zum Einen eine stabile Wechselspannungsque
 Die zum Kalibrieren benötigte Messspannung muss im Bereich von 0-200mV möglichst fein regelbar sein.
 Hierzu kann die Wechselspannungsquelle mit einem Spannungsteiler und einem Poti herunter gesetzt werden.
 
-Zur Vereinfachung der Berechnungen kann dieses [Excel-Sheet](https://github.com/Pfannex/ADE7953_Breakoutboard/raw/master/_Datasheet/calibration.xls) genutzt werden:
+Zur Vereinfachung der Berechnungen kann dieses [Excel-Sheet](https://github.com/Pfannex/ADE7953_Breakoutboard/raw/master/_Datasheet/calibration.xls) genutzt werden.
+
+**WICHTIG** Vor Beginn der Kalibrierung müssen alle xGAIN-Register auf Default-Werte (0x400000) gesetzt werden.
+Dies kann z.B. über das Topic ../Control/setDefault erfolgen. 
 
 1. [**Kalibrierung der Messeingänge (RMS-Werte)**](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/Kalibrierung-%7C-ADE7953-MQTT-Wattmeter/#kalibrierung-der-rms-werte)
   - [Einstellen der Eingangsempfindlichkeit der Messeingänge [V, IA, IB]](https://github.com/Pfannex/ADE7953_Breakoutboard/wiki/Kalibrierung-%7C-ADE7953-MQTT-Wattmeter/#einstellen-der-eingangsempfindlichkeit-der-messeing%C3%A4nge-v-ia-ib)
