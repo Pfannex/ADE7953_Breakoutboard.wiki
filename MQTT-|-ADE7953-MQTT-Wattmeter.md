@@ -45,6 +45,7 @@ ESP8266_1032096
     * /V_INST
     * /IA_INST
     * /IB_INST
+    * /getWaves
 
 Folgende Topics werden vom ESP8266 **published**:
 
