@@ -260,18 +260,18 @@ Das entsprechende Energie-Register wird auf 0 gesetzt.
 ***
 
 ### _getValues_
-### ESP8266_1032096/ADE7953/Control/_getValues_ samples [default=50]
+### ESP8266_1032096/ADE7953/Control/_getValues_ 
 Die Momentanmesswerte (instantaneous) werden nur auf Anforderung übertragen.
 Vom ESP8266 werden dann die letzten Momentanwerte übertragen.
-Die Anzahl der angeforderten Momentanwerte kann über das Value _samples_ eingestellt werden.
-Die maximale Anzahl von Samples ist auf 100-Samples beschränkt.
-Ohne Angabe der Samples werden als default 50 Momentanwerte übertragen.
+Die Anzahl der angeforderten Perioden kann über das SoftRegister _Periods_ eingestellt werden.
+Die SampleRate kann über das SoftRegister _SampleRate_ eingestellt werden.
 
 | Topic | Inhalt |
 | :--- | :--- |
-| ESP8266_1032096/ADE7953/getValues/V_INST | Anforderung von 50 Samples [default]|     
-| ESP8266_1032096/ADE7953/getValues/IA_INST 50 | Anforderung von 50 Samples|     
-| ESP8266_1032096/ADE7953/getValues/IB_INST 150 | Anforderung von 100 Samples [MAX]|     
+| ESP8266_1032096/ADE7953/getValues/V_INST | Anforderung V|     
+| ESP8266_1032096/ADE7953/getValues/IA_INST | Anforderung IA|     
+| ESP8266_1032096/ADE7953/getValues/IB_INST | Anforderung IB|     
+| ESP8266_1032096/ADE7953/getValues/getWaves | alle drei Kanäle werden nacheinander übertragen|     
 
 Die Übertragenen Messwerte liegen im Format int32 vor.
 Die Wertepaare werden in folgendem Format übertragen:
