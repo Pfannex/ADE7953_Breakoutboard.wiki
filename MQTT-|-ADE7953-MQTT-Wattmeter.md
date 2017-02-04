@@ -14,7 +14,7 @@ Die Softwareregister können genau wie die Hardwareregister mit den Topics /read
 |WbB | 0x507 | Skalierter Wert der **Blind**arbeit B|
 |WsB | 0x508 | Skalierter Wert der **Schein**arbeit B|
 |updateTimeEnergy | 0x509 | Energiemessung interner Updatezyklus|
-|SampleRate | 0x50B | INST SampleRate [kHz]|
+|SampleRate | 0x50B | INST SampleRate [Hz] (MAX=4000)|
 |Periods | 0x50C | Anzahl der INST Perioden|
 
 ***
