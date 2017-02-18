@@ -46,6 +46,8 @@ ESP8266_1032096
     * /IA_INST
     * /IB_INST
     * /getWaves
+  * /Relay
+    * [/set]()
 
 Folgende Topics werden vom ESP8266 **published**:
 
@@ -92,6 +94,8 @@ ESP8266_1032096
     * /IA_INST
     * /IB_INST
     * /Time
+  * /Relay
+    * [/state]()
 
 ***
 ### _Reboot_
