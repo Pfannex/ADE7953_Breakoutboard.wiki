@@ -4,7 +4,7 @@
 
 Nach dem ersten Start spannt der ESP8266 einen Accesspoint auf. 
 In die SSID des AP ist die spezifische Serial des ESP-Chips integriert.
-Die Zugangsdaten können über die Serielle Schnittstelle des ESP8266 angezeigt werden.
+Die Zugangsdaten können über die Serielle Schnittstelle des ESP8266 angezeigt werden. Diese ist auf 115.200 baud eingestellt.
 
 ![](https://github.com/Pfannex/ADE7953_Breakoutboard/blob/master/Pics/AP_start.PNG)![](https://github.com/Pfannex/ADE7953_Breakoutboard/blob/master/Pics/AP_config.PNG)
 
